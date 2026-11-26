@@ -8,7 +8,7 @@ function formatDate(value: string | null) {
   return new Date(value).toLocaleString("vi-VN");
 }
 
-export default function ApiKeyManager({ initialStatus }: { initialStatus: DealerApiKeyStatus }) {
+export default function ApiKeyManager({ initialStatus, onKeyCreated }: { initialStatus: DealerApiKeyStatus; onKeyCreated?: (key: string) => void }) {
   const [status, setStatus] = useState(initialStatus);
   const [newKey, setNewKey] = useState<string | null>(null);
   const [isLoading, setIsLoading] = useState(false);
@@ -25,6 +25,7 @@ export default function ApiKeyManager({ initialStatus }: { initialStatus: Dealer
       const data = await res.json();
       if (!res.ok || !data.ok) throw new Error(data.error || "Không tạo được key");
       setNewKey(data.apiKey);
+      onKeyCreated?.(data.apiKey);
       setStatus({ hasKey: true, apiKeySuffix: data.apiKey.slice(-6), createdAt: data.createdAt, lastUsedAt: null });
     } catch (e) {
       setError(e instanceof Error ? e.message : "Có lỗi xảy ra");

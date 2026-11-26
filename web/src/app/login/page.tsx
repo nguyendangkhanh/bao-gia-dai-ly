@@ -8,6 +8,10 @@ import LoginSubmitButton from "./LoginSubmitButton";
 const ERROR_MESSAGE: Record<string, string> = {
   missing_pass: "Vui lòng nhập mật khẩu.",
   invalid_pass: "Mật khẩu không đúng.",
+  // CRM API errors
+  api_unavailable: "Không kết nối được hệ thống CRM. Vui lòng thử lại sau.",
+  missing_api_env: "Thiếu cấu hình CRM API (CRM_API_BASE_URL hoặc BACKEND_BEARER_TOKEN).",
+  // Google Sheets errors (fallback mode)
   missing_sheet_env: "Thiếu GOOGLE_SHEET_ID_agentPrice1/2 trong file .env.",
   invalid_credential_type: "client_secret.json hiện không phải Service Account JSON nên không thể đọc Sheet server-to-server.",
   sheet_permission: "Service account chưa được share quyền xem Google Sheet.",

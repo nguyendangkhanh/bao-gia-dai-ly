@@ -3,12 +3,14 @@ import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
 import { getAllDealers } from "@/lib/google-sheet";
+import { isDealerActiveByShortName } from "@/lib/dealer-status";
 
 export type PriceTier = "agent1" | "agent2";
 
 export type DealerApiKeyRecord = {
   keyHash: string;
   apiKeySuffix: string;
+  apiKeyRaw?: string;
   shortName: string;
   groupName: string;
   priceTier: PriceTier;
@@ -164,6 +166,7 @@ export async function issueApiKey(shortName: string): Promise<IssuedApiKeyResult
   const record: DealerApiKeyRecord = {
     keyHash,
     apiKeySuffix,
+    apiKeyRaw: rawKey,
     shortName: dealer.shortName,
     groupName: dealer.groupName,
     priceTier: dealer.priceTier,
@@ -223,6 +226,9 @@ export async function getDealerByApiKey(apiKey: string): Promise<PublicDealerInf
   const record = store.keys.find((k) => secureCompare(k.keyHash, targetHash));
   if (!record || record.revokedAt) return null;
 
+  const active = await isDealerActiveByShortName(record.shortName);
+  if (!active) return null;
+
   scheduleLastUsedUpdate(record.keyHash);
 
   return { shortName: record.shortName, groupName: record.groupName, priceTier: record.priceTier };
@@ -261,6 +267,12 @@ export async function revokeApiKeyForDealer(shortName: string): Promise<boolean>
   record.revokedAt = new Date().toISOString();
   await writeStore(store);
   return true;
+}
+
+export async function getApiKeyRawForDealer(shortName: string): Promise<string | null> {
+  const store = await readStore();
+  const record = store.keys.find((k) => normalize(k.shortName) === normalize(shortName) && !k.revokedAt);
+  return record?.apiKeyRaw || null;
 }
 
 export type MaskedDealerApiKeyRecord = DealerApiKeyRecord;

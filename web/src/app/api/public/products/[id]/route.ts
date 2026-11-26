@@ -31,7 +31,7 @@ export async function GET(req: NextRequest, { params }: { params: Promise<{ id: 
       getProductById(id),
       getSkuOrder().catch(() => []),
     ]);
-    if (shouldIgnoreProduct(product)) {
+    if (await shouldIgnoreProduct(product)) {
       return NextResponse.json({ error: "Không tìm thấy sản phẩm" }, { status: 404, headers: PUBLIC_API_CORS_HEADERS });
     }
 
