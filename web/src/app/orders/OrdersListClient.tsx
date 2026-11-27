@@ -175,7 +175,7 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
 
   return (
     <div className="min-h-screen bg-[#f5f5f5]">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 py-6 space-y-5">
+      <div className="max-w-7xl mx-auto px-3 sm:px-6 py-4 sm:py-6 pb-24 lg:pb-6 space-y-4 sm:space-y-5">
         {/* Header */}
         <div className="flex items-center justify-between">
           <div>
@@ -224,15 +224,93 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
           </button>
         </div>
 
-        {/* Table */}
-        <div className="bg-white rounded-lg border border-zinc-200 overflow-hidden">
+        {/* Mobile card list */}
+        <div className="lg:hidden space-y-2">
+          {loading ? (
+            <div className="bg-white rounded-lg border border-zinc-200 py-16 text-center text-zinc-400 text-sm">Đang tải...</div>
+          ) : orders.length === 0 ? (
+            <div className="bg-white rounded-lg border border-zinc-200 py-16 text-center">
+              <p className="text-zinc-400 text-sm">Chưa có đơn hàng nào</p>
+              <Link href="/products" className="text-orange-500 hover:underline text-sm mt-2 inline-block">Đặt hàng ngay</Link>
+            </div>
+          ) : (
+            orders.map((order) => {
+              const cfg = STATUS_CONFIG[order.status] || STATUS_CONFIG.pending;
+              const orderDate = order.order?.completedOn || order.order?.deliveredOn || order.order?.createdOn || order.createdOn;
+              const isExpanded = expandedId === order.id;
+              const lineItems = order.order?.lineItems || [];
+              const thu = getTongThu(order);
+              const dl = getTongTienDL(order);
+              const kq = thu - dl;
+
+              return (
+                <div key={order.id} className="bg-white rounded-lg border border-zinc-200 overflow-hidden">
+                  <div
+                    className="px-3 py-3 cursor-pointer active:bg-zinc-50"
+                    onClick={() => setExpandedId(isExpanded ? null : order.id)}
+                  >
+                    <div className="flex items-center justify-between gap-2">
+                      <div className="flex items-center gap-2 min-w-0">
+                        <span className="text-blue-600 font-semibold text-xs">{order.orderCode}</span>
+                        <span className="text-[10px] text-zinc-400">{formatDate(orderDate)}</span>
+                      </div>
+                      <span
+                        className="text-[10px] px-2 py-0.5 rounded-full border font-medium whitespace-nowrap flex-shrink-0"
+                        style={{ color: cfg.color, borderColor: cfg.border, backgroundColor: cfg.bg }}
+                      >
+                        {cfg.label}
+                      </span>
+                    </div>
+
+                    {lineItems.length > 0 && (
+                      <div className="mt-2 space-y-1">
+                        {lineItems.slice(0, 2).map((li) => {
+                          const img = li.imageUrl || li.productVariant?.image?.sizes?.thumbnail?.url || li.productVariant?.image?.sizes?.small?.url || li.productVariant?.image?.url;
+                          const name = li.name || li.productVariant?.barcode || li.productVariant?.displayName || li.productVariant?.sku || `#${li.id}`;
+                          return (
+                            <div key={li.id} className="flex items-center gap-2">
+                              {img ? (
+                                <img src={img} alt="" className="w-7 h-7 rounded object-cover flex-shrink-0 border border-zinc-200" />
+                              ) : (
+                                <div className="w-7 h-7 rounded bg-zinc-100 flex items-center justify-center flex-shrink-0 text-zinc-300 text-[10px]">SP</div>
+                              )}
+                              <span className="text-[11px] text-zinc-600 leading-snug truncate">{li.quantity}x {name}</span>
+                            </div>
+                          );
+                        })}
+                        {lineItems.length > 2 && (
+                          <span className="text-[10px] text-zinc-400">+{lineItems.length - 2} sản phẩm khác</span>
+                        )}
+                      </div>
+                    )}
+
+                    <div className="mt-2 flex items-center gap-3 text-[11px]">
+                      <span className="text-zinc-500">Thu: <span className="text-zinc-700 font-medium">+{formatVnd(thu)}</span></span>
+                      <span className="text-zinc-500">Vốn: <span className="font-medium" style={{ color: "#f97316" }}>-{formatVnd(dl)}</span></span>
+                      <span className="font-bold ml-auto" style={{ color: kq >= 0 ? "#22c55e" : "#ef4444" }}>HH: {kq >= 0 ? "+" : ""}{formatVnd(kq)}</span>
+                    </div>
+                  </div>
+
+                  {isExpanded && (
+                    <div className="border-t border-zinc-100 bg-zinc-50/80 px-1 py-4">
+                      <OrderDetail order={order} lineItems={lineItems} />
+                    </div>
+                  )}
+                </div>
+              );
+            })
+          )}
+        </div>
+
+        {/* Desktop table */}
+        <div className="hidden lg:block bg-white rounded-lg border border-zinc-200 overflow-hidden">
           <div className="overflow-x-auto">
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-zinc-200 bg-zinc-50/50">
                   <th className="text-left font-semibold text-zinc-700 px-3 py-3 whitespace-nowrap">Ngày</th>
                   <th className="text-left font-semibold text-zinc-700 px-3 py-3">Đơn hàng</th>
-                  <th className="text-left font-semibold text-zinc-700 px-3 py-3 whitespace-nowrap hidden sm:table-cell">Khách hàng</th>
+                  <th className="text-left font-semibold text-zinc-700 px-3 py-3 whitespace-nowrap">Khách hàng</th>
                   <th className="text-right font-semibold text-zinc-700 px-3 py-3 whitespace-nowrap">Thu / Vốn / HH</th>
                   <th className="text-center font-semibold text-zinc-700 px-3 py-3 whitespace-nowrap">TT</th>
                 </tr>
@@ -297,7 +375,7 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
                               </div>
                             )}
                           </td>
-                          <td className="px-3 py-2.5 hidden sm:table-cell align-top">
+                          <td className="px-3 py-2.5 align-top">
                             {custName || custPhone || custAddr ? (
                               <div>
                                 {custName && <div className="text-xs font-medium text-zinc-800">{custName}</div>}
@@ -325,7 +403,7 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
 
                         {isExpanded && (
                           <tr className="bg-zinc-50/80">
-                            <td colSpan={5} className="px-0 sm:px-4 py-4">
+                            <td colSpan={5} className="px-4 py-4">
                               <OrderDetail order={order} lineItems={lineItems} />
                             </td>
                           </tr>
@@ -337,32 +415,32 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
               </tbody>
             </table>
           </div>
-
-          {/* Pagination */}
-          {totalPages > 1 && (
-            <div className="flex items-center justify-between border-t border-zinc-200 px-4 py-3">
-              <span className="text-sm text-zinc-500">
-                Trang {page} / {totalPages} · {total} đơn
-              </span>
-              <div className="flex gap-1.5">
-                <button
-                  onClick={() => setPage((p) => Math.max(1, p - 1))}
-                  disabled={page <= 1}
-                  className="px-3 py-1.5 text-sm border border-zinc-300 rounded-md disabled:opacity-30 hover:bg-zinc-50"
-                >
-                  ‹ Trước
-                </button>
-                <button
-                  onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
-                  disabled={page >= totalPages}
-                  className="px-3 py-1.5 text-sm border border-zinc-300 rounded-md disabled:opacity-30 hover:bg-zinc-50"
-                >
-                  Sau ›
-                </button>
-              </div>
-            </div>
-          )}
         </div>
+
+        {/* Pagination */}
+        {totalPages > 1 && (
+          <div className="flex items-center justify-between bg-white rounded-lg border border-zinc-200 px-4 py-3">
+            <span className="text-xs sm:text-sm text-zinc-500">
+              Trang {page} / {totalPages} · {total} đơn
+            </span>
+            <div className="flex gap-1.5">
+              <button
+                onClick={() => setPage((p) => Math.max(1, p - 1))}
+                disabled={page <= 1}
+                className="px-3 py-1.5 text-xs sm:text-sm border border-zinc-300 rounded-md disabled:opacity-30 hover:bg-zinc-50"
+              >
+                ‹ Trước
+              </button>
+              <button
+                onClick={() => setPage((p) => Math.min(totalPages, p + 1))}
+                disabled={page >= totalPages}
+                className="px-3 py-1.5 text-xs sm:text-sm border border-zinc-300 rounded-md disabled:opacity-30 hover:bg-zinc-50"
+              >
+                Sau ›
+              </button>
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );

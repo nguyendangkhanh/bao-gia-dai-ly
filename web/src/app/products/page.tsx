@@ -171,7 +171,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
 
   return (
     <>
-      <main className="mx-auto w-full max-w-7xl space-y-5 overflow-x-hidden p-4 md:p-6 fade-in">
+      <main className="mx-auto w-full max-w-7xl space-y-5 overflow-x-hidden p-4 md:p-6 pb-20 lg:pb-6 fade-in">
         <section className="rounded-2xl bg-gradient-to-r from-[#ff6b35] via-[#f97316] to-[#e63946] p-5 text-white shadow-xl">
           <div className="flex items-start justify-between gap-3">
             <div>
@@ -179,15 +179,15 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
               <p className="mt-1 text-sm text-white/90">Danh sách sản phẩm hiển thị theo nhóm giá: {session.priceTier === "agent1" ? "Đại lý 1" : "Đại lý 2"}</p>
             </div>
             <div className="flex items-center gap-2">
-              <CartIcon />
-              <Link href="/orders" className="rounded-lg border border-white/60 bg-white/10 px-3 py-1.5 text-sm font-semibold text-white hover:bg-white/20">
+              <div className="hidden lg:block"><CartIcon /></div>
+              <Link href="/orders" className="hidden lg:inline-flex rounded-lg border border-white/60 bg-white/10 px-3 py-1.5 text-sm font-semibold text-white hover:bg-white/20">
                 Đơn hàng
               </Link>
-              <Link href="/api-key" className="rounded-lg border border-white/60 bg-white/10 px-3 py-1.5 text-sm font-semibold text-white hover:bg-white/20">
+              <Link href="/api-key" className="hidden sm:inline-flex rounded-lg border border-white/60 bg-white/10 px-3 py-1.5 text-sm font-semibold text-white hover:bg-white/20">
                 🔑 API
               </Link>
               <form action={logoutAction}>
-                <button type="submit" className="rounded-lg border border-white/60 bg-white/10 px-3 py-1.5 text-sm font-semibold text-white">Logout</button>
+                <button type="submit" className="rounded-lg border border-white/60 bg-white/10 px-2.5 py-1.5 text-xs sm:text-sm sm:px-3 font-semibold text-white">Logout</button>
               </form>
             </div>
           </div>

@@ -414,8 +414,14 @@ export default function ApiOrderBuilder({
   const totalCost = lineItems.reduce((s, li) => s + li.dealerPrice * li.quantity, 0);
   const totalProfit = totalSelling - totalCost;
 
-  // Show address selects when: not_found OR (found but no addresses) OR idle with no addresses loaded
-  const showAddressSelects = customerStatus === "not_found" || (customerStatus === "found" && customerAddresses.length === 0);
+  // Load wards when customer address has provinceCode (from lookup)
+  const prevProvinceRef = useRef<number | null>(null);
+  useEffect(() => {
+    if (customer.provinceCode && customer.provinceCode !== prevProvinceRef.current) {
+      prevProvinceRef.current = customer.provinceCode;
+      fetchWards("", customer.provinceCode);
+    }
+  }, [customer.provinceCode, fetchWards]);
 
   return (
     <div className="space-y-5">
@@ -557,6 +563,7 @@ export default function ApiOrderBuilder({
               setCustomerStatus("idle");
               setCustomerAddresses([]);
               setSelectedAddressId(null);
+              prevProvinceRef.current = null;
             }}
             className="flex-1 border rounded-lg px-3 py-2 text-sm"
           />
@@ -648,65 +655,39 @@ export default function ApiOrderBuilder({
           />
         </div>
 
-        {/* Province / Ward selects — shown for new customer or customer without addresses */}
-        {showAddressSelects ? (
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
-            <SearchSelect
-              placeholder="Tỉnh / Thành phố"
-              value={customer.city}
-              options={provinces}
-              loading={provincesLoading}
-              onSearch={(q) => fetchProvinces(q)}
-              onSelect={(item) => {
-                setCustomer((c) => ({ ...c, city: item.name, provinceCode: item.id, ward: "", wardCode: null, district: "" }));
-                setWards([]);
-              }}
-              onClear={() => {
-                setCustomer((c) => ({ ...c, city: "", provinceCode: null, ward: "", wardCode: null, district: "" }));
-                setWards([]);
-              }}
-            />
-            <SearchSelect
-              placeholder="Phường / Xã / Quận / Huyện"
-              value={customer.ward ? [customer.ward, customer.district].filter(Boolean).join(", ") : ""}
-              options={wards}
-              loading={wardsLoading}
-              disabled={!customer.provinceCode}
-              onSearch={(q) => { if (customer.provinceCode) fetchWards(q, customer.provinceCode); }}
-              onSelect={(item) => {
-                const parts = item.name.split(",").map((s) => s.trim());
-                const ward = parts[0] || "";
-                const district = parts[1] || "";
-                setCustomer((c) => ({ ...c, ward, district, wardCode: item.id }));
-              }}
-              onClear={() => setCustomer((c) => ({ ...c, ward: "", district: "", wardCode: null }))}
-            />
-          </div>
-        ) : (
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-2">
-            <input
-              type="text"
-              placeholder="Phường / Xã"
-              value={customer.ward}
-              onChange={(e) => setCustomer((c) => ({ ...c, ward: e.target.value }))}
-              className="border rounded-lg px-3 py-2 text-sm"
-            />
-            <input
-              type="text"
-              placeholder="Quận / Huyện"
-              value={customer.district}
-              onChange={(e) => setCustomer((c) => ({ ...c, district: e.target.value }))}
-              className="border rounded-lg px-3 py-2 text-sm"
-            />
-            <input
-              type="text"
-              placeholder="Tỉnh / Thành phố"
-              value={customer.city}
-              onChange={(e) => setCustomer((c) => ({ ...c, city: e.target.value }))}
-              className="border rounded-lg px-3 py-2 text-sm"
-            />
-          </div>
-        )}
+        {/* Province / Ward selects */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+          <SearchSelect
+            placeholder="Tỉnh / Thành phố"
+            value={customer.city}
+            options={provinces}
+            loading={provincesLoading}
+            onSearch={(q) => fetchProvinces(q)}
+            onSelect={(item) => {
+              setCustomer((c) => ({ ...c, city: item.name, provinceCode: item.id, ward: "", wardCode: null, district: "" }));
+              setWards([]);
+            }}
+            onClear={() => {
+              setCustomer((c) => ({ ...c, city: "", provinceCode: null, ward: "", wardCode: null, district: "" }));
+              setWards([]);
+            }}
+          />
+          <SearchSelect
+            placeholder="Phường / Xã / Quận / Huyện"
+            value={customer.ward ? [customer.ward, customer.district].filter(Boolean).join(", ") : ""}
+            options={wards}
+            loading={wardsLoading}
+            disabled={!customer.provinceCode}
+            onSearch={(q) => { if (customer.provinceCode) fetchWards(q, customer.provinceCode); }}
+            onSelect={(item) => {
+              const parts = item.name.split(",").map((s) => s.trim());
+              const ward = parts[0] || "";
+              const district = parts[1] || "";
+              setCustomer((c) => ({ ...c, ward, district, wardCode: item.id }));
+            }}
+            onClear={() => setCustomer((c) => ({ ...c, ward: "", district: "", wardCode: null }))}
+          />
+        </div>
       </div>
 
       {/* Location + options */}

@@ -8015,6 +8015,27 @@
           }
         }
       ]
+    },
+    {
+      "dealerShortName": "Alex VGS",
+      "snapshotVersion": "2026-11-27T03:43:20.710Z",
+      "priceTier": "agent1",
+      "acknowledgedAt": "2026-11-27T03:43:22.130Z",
+      "changedVariantIds": [
+        957
+      ],
+      "changes": [
+        {
+          "variantId": 957,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 351000,
+            "newValue": 180000,
+            "amount": 171000,
+            "direction": "decreased"
+          }
+        }
+      ]
     }
   ]
 }

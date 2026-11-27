@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-26T09:36:11.393Z",
+  "updatedAt": "2026-11-27T06:47:03.425Z",
   "dealers": [
     {
       "name": "Đại Lý Hacom",
@@ -12,7 +12,7 @@
       "name": "Đại Lý Laviehome",
       "shortName": "Đại Lý Laviehome",
       "groupName": "Laviehome _ Manson",
-      "pass": "5a6744e473d72be19ab522220711bb86c30ce92cc17ebe4b53b900a036f0e02a",
+      "pass": "c4318372f98f4c46ed3a32c16ee4d7a76c832886d887631c0294b3314f34edf1",
       "priceTier": "agent2"
     },
     {
@@ -47,7 +47,7 @@
       "name": "Đại Lý Nguyễn Vũ",
       "shortName": "Đại Lý Nguyễn Vũ",
       "groupName": "Đại lý Nguyenvu.store - The Manson 0988448311",
-      "pass": "b1b5ded892978127493df84eb42084f5a9f530a63a62c7598a9a8c88a7c4c6b5",
+      "pass": "Aa123456",
       "priceTier": "agent2"
     },
     {
@@ -236,7 +236,7 @@
       "name": "Alex VGS",
       "shortName": "Alex VGS",
       "groupName": "Alex x Manson",
-      "pass": "c1120e3a17438007ceb816dd09c7c4fd3eb985cdceb9ff81533251a735ff779b",
+      "pass": "e3f961a998c170860de4cab5c8f9548522a1938d6599cf40f827333b503d8eed",
       "priceTier": "agent1"
     },
     {

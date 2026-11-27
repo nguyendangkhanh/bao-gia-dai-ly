@@ -1,6 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 import { authenticatePublicApiRequest, PUBLIC_API_CORS_HEADERS } from "@/lib/public-api";
-import { getDealerCatalog, parseDealerSort, sortDealerCatalog } from "@/lib/dealer-catalog";
+import { getDealerCatalog, getDealerCatalogFromAdmin, parseDealerSort, sortDealerCatalog } from "@/lib/dealer-catalog";
+import { getDealerIdByShortName } from "@/lib/dealer-status";
 
 export async function OPTIONS() {
   return new NextResponse(null, {
@@ -20,7 +21,10 @@ export async function GET(req: NextRequest) {
   const sort = parseDealerSort(searchParams.get("sort"));
 
   try {
-    const catalog = await getDealerCatalog(search, auth.dealer.priceTier);
+    const dealerId = await getDealerIdByShortName(auth.dealer.shortName);
+    const catalog = dealerId
+      ? await getDealerCatalogFromAdmin(dealerId, search)
+      : await getDealerCatalog(search, auth.dealer.priceTier);
     const sorted = sortDealerCatalog(catalog, sort);
 
     const totalItems = sorted.length;

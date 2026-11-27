@@ -1,9 +1,23 @@
 "use client";
 
-import { useRef, useState } from "react";
-import ProductVariantsCardList from "@/components/products/ProductVariantsCardList";
-import type { PriceAcknowledgementVariantChange } from "@/lib/price-notifications";
+import { useState, useMemo } from "react";
+import { useCart } from "@/components/cart/CartProvider";
 import { resolveImageUrl } from "@/lib/image-url";
+import type { PriceAcknowledgementVariantChange } from "@/lib/price-notifications";
+
+type Variant = {
+  id: number;
+  barcode: string | null;
+  displayName: string | null;
+  price: number | null;
+  agentPrice1: number | null;
+  agentPrice2: number | null;
+  imageId: number | null;
+  weight?: number | null;
+  packageLength?: number | null;
+  packageWidth?: number | null;
+  packageHeight?: number | null;
+};
 
 type Product = {
   id: number;
@@ -12,331 +26,372 @@ type Product = {
   cover?: string;
   retailMin: number;
   retailMax: number;
-  variants: {
-    id: number;
-    barcode: string | null;
-    displayName: string | null;
-    price: number | null;
-    agentPrice1: number | null;
-    agentPrice2: number | null;
-    imageId: number | null;
-    weight?: number | null;
-    packageLength?: number | null;
-    packageWidth?: number | null;
-    packageHeight?: number | null;
-  }[];
-  images?: { id: number; url: string }[];
+  variants: Variant[];
+  images?: { id: number; url: string; variantIds?: number[] }[];
 };
 
-const imageUrl = resolveImageUrl;
-
-function formatVnd(value: number | null | undefined) {
-  if (value === null || value === undefined) return "0đ";
-  return `${value.toLocaleString("vi-VN")}đ`;
+function fmt(n: number) {
+  return n.toLocaleString("vi-VN") + "đ";
 }
 
-function formatDate(isoString?: string) {
-  if (!isoString) return "";
-  try {
-    const d = new Date(isoString);
-    if (isNaN(d.getTime())) return "";
-    const day = String(d.getDate()).padStart(2, "0");
-    const month = String(d.getMonth() + 1).padStart(2, "0");
-    const year = d.getFullYear();
-    const hours = String(d.getHours()).padStart(2, "0");
-    const minutes = String(d.getMinutes()).padStart(2, "0");
-    return `${day}-${month}-${year} ${hours}:${minutes}`;
-  } catch {
-    return "";
-  }
+function getVImg(images: { id: number; url: string }[] | undefined, imageId: number | null) {
+  if (!imageId || !images) return null;
+  return images.find((i) => i.id === imageId)?.url || null;
 }
+
+const GRID_OPTIONS = [
+  { cols: 5, label: "5" },
+  { cols: 6, label: "6" },
+  { cols: 7, label: "7" },
+  { cols: 8, label: "8" },
+  { cols: 9, label: "9" },
+  { cols: 10, label: "10" },
+] as const;
+
+const GRID_CLASS: Record<number, string> = {
+  5: "grid-cols-2 sm:grid-cols-3 lg:grid-cols-5",
+  6: "grid-cols-2 sm:grid-cols-4 lg:grid-cols-6",
+  7: "grid-cols-2 sm:grid-cols-4 lg:grid-cols-7",
+  8: "grid-cols-2 sm:grid-cols-5 lg:grid-cols-8",
+  9: "grid-cols-2 sm:grid-cols-5 lg:grid-cols-9",
+  10: "grid-cols-2 sm:grid-cols-6 lg:grid-cols-10",
+};
 
 export default function ProductsSectionList({
   products,
   priceTier,
-  recentlyChangedPriceDeltas = [],
-  matchedVariantIds = {},
 }: {
   products: Product[];
   priceTier: "agent1" | "agent2";
   recentlyChangedPriceDeltas?: PriceAcknowledgementVariantChange[];
   matchedVariantIds?: Record<number, number>;
 }) {
-  const [expandedProductId, setExpandedProductId] = useState<number | null>(null);
-  const [popupProductId, setPopupProductId] = useState<number | null>(null);
-  const [expandedChangesIds, setExpandedChangesIds] = useState<Set<number>>(new Set());
-  const touchStartYRef = useRef<number | null>(null);
-  const mobileTapThreshold = 10;
+  const { addItem } = useCart();
+  const [gridCols, setGridCols] = useState(5);
+  const [popupProduct, setPopupProduct] = useState<Product | null>(null);
+  const [selectedIdx, setSelectedIdx] = useState(0);
+  const [addedId, setAddedId] = useState<number | null>(null);
+  const [galleryIdx, setGalleryIdx] = useState(0);
 
-  const onToggleProduct = (productId: number, productName: string) => {
-    const isDesktop = typeof window !== "undefined" && window.innerWidth >= 1024;
-    const isOpeningInline = expandedProductId !== productId;
-    const isOpeningPopup = popupProductId !== productId;
+  const openPopup = (p: Product) => {
+    setPopupProduct(p);
+    setSelectedIdx(0);
+    setGalleryIdx(0);
+  };
 
-    if (isDesktop) {
-      setPopupProductId((prev) => (prev === productId ? null : productId));
-    } else {
-      setExpandedProductId((prev) => (prev === productId ? null : productId));
+  const closePopup = () => setPopupProduct(null);
+
+  const handleAdd = (p: Product, v: Variant) => {
+    const dp = (priceTier === "agent1" ? v.agentPrice1 : v.agentPrice2) || 0;
+    const img = getVImg(p.images, v.imageId) || p.cover || null;
+    addItem({
+      variantId: v.id,
+      productId: p.id,
+      productName: p.name,
+      variantName: v.barcode || v.displayName || "",
+      sku: null,
+      retailPrice: v.price || 0,
+      dealerPrice: dp,
+      quantity: 1,
+      imageUrl: img ? resolveImageUrl(img) : null,
+    });
+    setAddedId(v.id);
+    setTimeout(() => setAddedId((prev) => (prev === v.id ? null : prev)), 1200);
+  };
+
+  const selectedVariant = popupProduct?.variants[selectedIdx] || null;
+  const selDp = selectedVariant
+    ? (priceTier === "agent1" ? selectedVariant.agentPrice1 : selectedVariant.agentPrice2) || 0
+    : 0;
+  const selRetail = selectedVariant?.price || 0;
+  const selDiscount = selRetail > 0 && selDp < selRetail
+    ? Math.round(((selRetail - selDp) / selRetail) * 100)
+    : 0;
+
+  const popupImages = useMemo(() => {
+    if (!popupProduct) return [];
+    const imgs = (popupProduct.images || []).filter((i) => i.url);
+    if (!selectedVariant) return imgs;
+    const main = imgs.find((i) => i.id === selectedVariant.imageId);
+    const linked = imgs.filter(
+      (i) => i.variantIds?.includes(selectedVariant.id) && i.id !== selectedVariant.imageId
+    );
+    if (main) {
+      const rest = imgs.filter((i) => i.id !== main.id && !linked.some((l) => l.id === i.id));
+      return [main, ...linked, ...rest];
     }
+    return imgs;
+  }, [popupProduct, selectedVariant]);
 
-    if ((isDesktop && isOpeningPopup) || (!isDesktop && isOpeningInline)) {
-      void fetch("/api/telemetry/product-view", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ productName }),
-      }).catch(() => undefined);
-    }
-  };
-
-  const handleProductClick = (productId: number, productName: string) => {
-    onToggleProduct(productId, productName);
-  };
-
-  const handleProductKeyDown = (event: React.KeyboardEvent<HTMLElement>, productId: number, productName: string) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      onToggleProduct(productId, productName);
-    }
-  };
-
-  const closePopup = () => setPopupProductId(null);
-
-  const popupProduct = products.find((p) => p.id === popupProductId) || null;
-
-  const onSectionClick = (productId: number, productName: string) => {
-    if (typeof window !== "undefined" && window.innerWidth >= 1024) {
-      handleProductClick(productId, productName);
-    }
-  };
-
-  const onSectionKeyDown = (event: React.KeyboardEvent<HTMLElement>, productId: number, productName: string) => {
-    handleProductKeyDown(event, productId, productName);
-  };
-
-  const onSectionTouchStart = (event: React.TouchEvent<HTMLElement>) => {
-    touchStartYRef.current = event.touches[0]?.clientY ?? null;
-  };
-
-  const onSectionTouchEnd = (productId: number, productName: string, event: React.TouchEvent<HTMLElement>) => {
-    const touchStartY = touchStartYRef.current;
-    touchStartYRef.current = null;
-
-    const touchEndY = event.changedTouches[0]?.clientY;
-    if (touchStartY === null || touchEndY === undefined) return;
-    if (Math.abs(touchEndY - touchStartY) > mobileTapThreshold) return;
-
-    if (typeof window !== "undefined" && window.innerWidth < 1024) {
-      onToggleProduct(productId, productName);
-    }
-  };
+  const currentImg = popupImages[galleryIdx] || popupImages[0];
 
   return (
-    <div className="grid grid-cols-1 gap-4 lg:grid-cols-3 2xl:grid-cols-3">
-      {products.map((p) => {
-        const isExpanded = expandedProductId === p.id;
-        
-        const productChanges = p.variants
-          .map((v) => recentlyChangedPriceDeltas.find((c) => c.variantId === v.id))
-          .filter(Boolean) as PriceAcknowledgementVariantChange[];
-        const hasChangedPrice = productChanges.length > 0;
-        
-        const latestAckAt = productChanges.reduce((latest, c) => {
-          if (!c.acknowledgedAt) return latest;
-          if (!latest) return c.acknowledgedAt;
-          return new Date(c.acknowledgedAt) > new Date(latest) ? c.acknowledgedAt : latest;
-        }, undefined as string | undefined);
-
-        const matchedVariantId = matchedVariantIds[p.id] ?? null;
-        const matchedVariant = matchedVariantId ? p.variants.find((v) => v.id === matchedVariantId) ?? null : null;
-        const cardCover = (() => {
-          if (!matchedVariant) return p.cover || null;
-          const img = matchedVariant.imageId ? p.images?.find((i) => i.id === matchedVariant.imageId) : null;
-          return img?.url || p.images?.[0]?.url || p.cover || null;
-        })();
-        const matchedLabel = matchedVariant ? (matchedVariant.barcode || matchedVariant.displayName || null) : null;
-
-        return (
-          <section
-            key={p.id}
-            className={`relative cursor-pointer overflow-hidden rounded-2xl border p-4 shadow-lg transition-all duration-200 hover:-translate-y-0.5 hover:shadow-xl ${
-              hasChangedPrice
-                ? "border-orange-500 shadow-[0_0_12px_rgba(249,115,22,0.15)] ring-1 ring-orange-500/30"
-                : "border-orange-100 bg-white"
+    <>
+      {/* Grid column selector */}
+      <div className="hidden lg:flex items-center justify-end gap-1 mb-3">
+        <span className="text-xs text-zinc-400 mr-1">Hiển thị:</span>
+        {GRID_OPTIONS.map((opt) => (
+          <button
+            key={opt.cols}
+            onClick={() => setGridCols(opt.cols)}
+            className={`h-7 w-7 rounded-md text-xs font-semibold transition-all cursor-pointer ${
+              gridCols === opt.cols
+                ? "bg-orange-500 text-white shadow-sm"
+                : "bg-zinc-100 text-zinc-500 hover:bg-zinc-200"
             }`}
-            onClick={() => onSectionClick(p.id, p.name)}
-            onTouchStart={onSectionTouchStart}
-            onTouchEnd={(event) => onSectionTouchEnd(p.id, p.name, event)}
-            onKeyDown={(event) => onSectionKeyDown(event, p.id, p.name)}
-            role="button"
-            tabIndex={0}
           >
-            <div className="relative z-10">
-            {hasChangedPrice && (
-              <span className="absolute top-0 right-0 flex h-2.5 w-2.5">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-orange-400 opacity-75"></span>
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-orange-500"></span>
-              </span>
-            )}
-            <div className="flex items-start gap-3 sm:gap-4">
-              <div className="h-20 w-20 sm:h-24 sm:w-24 shrink-0 overflow-hidden rounded-xl border border-orange-100 bg-orange-50">
-                {cardCover ? (
-                  <img src={imageUrl(cardCover)} alt={matchedLabel || p.name} className="h-full w-full object-cover" />
-                ) : (
-                  <div className="flex h-full w-full items-center justify-center text-xs text-zinc-400">No image</div>
-                )}
-              </div>
-              <div className="min-w-0 flex-1 overflow-hidden">
-                <h2 className="text-base sm:text-lg font-semibold text-[#1a1a1a] break-words [overflow-wrap:anywhere] leading-snug">{p.name}</h2>
-                {matchedLabel && (
-                  <p className="mt-0.5 text-xs font-medium text-orange-700 truncate" title={matchedLabel}>{matchedLabel}</p>
-                )}
-                <div className="mt-1 flex">
-                  <span className="inline-flex items-center rounded-full bg-orange-50 px-2 py-0.5 text-xs font-semibold text-orange-700">
-                    Giá lẻ: {p.retailMin === p.retailMax ? `${p.retailMax.toLocaleString("vi-VN")} đ` : `${p.retailMin.toLocaleString("vi-VN")} - ${p.retailMax.toLocaleString("vi-VN")} đ`}
-                  </span>
-                </div>
-                {(() => {
-                  const firstVariant = p.variants?.[0];
-                  const weightKg = firstVariant?.weight ? firstVariant.weight / 1000 : null;
-                  const dimensionsText = (firstVariant?.packageLength && firstVariant?.packageWidth && firstVariant?.packageHeight)
-                    ? `${firstVariant.packageLength}x${firstVariant.packageWidth}x${firstVariant.packageHeight} cm`
-                    : null;
-                  if (!weightKg && !dimensionsText) return null;
-                  return (
-                    <div className="mt-1.5 flex items-center gap-2">
-                      {weightKg && (
-                        <span className="inline-flex items-center rounded-full bg-slate-50 border border-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
-                          ⚖️ {weightKg} kg
-                        </span>
-                      )}
-                      {dimensionsText && (
-                        <span className="inline-flex items-center rounded-full bg-slate-50 border border-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
-                          📦 {dimensionsText}
-                        </span>
-                      )}
-                    </div>
-                  );
-                })()}
-              </div>
-            </div>
+            {opt.label}
+          </button>
+        ))}
+      </div>
 
-            {hasChangedPrice && (
-              <div className="mt-3 rounded-xl bg-orange-50/80 border border-orange-100 p-2.5 text-xs text-orange-900 space-y-1" onClick={(e) => e.stopPropagation()}>
-                <div className="font-bold flex items-center justify-between gap-1">
-                  <span>✨ Xác nhận đổi giá: {latestAckAt ? formatDate(latestAckAt) : "Tuần này"}</span>
-                  {productChanges.length > 2 && (
-                    <button
-                      type="button"
-                      className="shrink-0 text-[10px] font-semibold text-orange-600 hover:text-orange-800"
-                      onClick={() => setExpandedChangesIds((prev) => {
-                        const next = new Set(prev);
-                        if (next.has(p.id)) next.delete(p.id);
-                        else next.add(p.id);
-                        return next;
-                      })}
-                    >
-                      {expandedChangesIds.has(p.id) ? "Thu gọn ▲" : `+${productChanges.length - 2} ▼`}
-                    </button>
+      {/* Product grid */}
+      <div className={`grid ${GRID_CLASS[gridCols] || GRID_CLASS[3]} gap-3 sm:gap-4`}>
+        {products.map((p) => {
+          const prices = p.variants
+            .map((v) => (priceTier === "agent1" ? v.agentPrice1 : v.agentPrice2) || 0)
+            .filter((x) => x > 0);
+          const dMin = prices.length ? Math.min(...prices) : 0;
+
+          return (
+            <div
+              key={p.id}
+              className="rounded-xl border border-zinc-200 bg-white overflow-hidden transition-shadow hover:shadow-lg cursor-pointer"
+              onClick={() => openPopup(p)}
+            >
+              <div className="aspect-square bg-zinc-50 overflow-hidden">
+                {p.cover ? (
+                  <img
+                    src={resolveImageUrl(p.cover)}
+                    alt={p.name}
+                    className="h-full w-full object-cover"
+                    loading="lazy"
+                  />
+                ) : (
+                  <div className="h-full w-full flex items-center justify-center text-zinc-300 text-4xl">
+                    📦
+                  </div>
+                )}
+              </div>
+              <div className="p-3">
+                <h3 className="text-sm font-bold text-zinc-900 leading-snug">{p.name}</h3>
+                {p.vendor && (
+                  <p className="text-[11px] text-zinc-400 mt-0.5">{p.vendor}</p>
+                )}
+                <div className="mt-1.5">
+                  <span className="text-[15px] font-bold text-orange-600">{fmt(dMin)}</span>
+                  {p.retailMin > 0 && (
+                    <span className="text-xs text-zinc-400 line-through ml-2">{fmt(p.retailMin)}</span>
                   )}
                 </div>
-                <div className="divide-y divide-orange-100/50">
-                  {(expandedChangesIds.has(p.id) ? productChanges : productChanges.slice(0, 2)).map((change) => {
-                    const v = p.variants.find((variant) => variant.id === change.variantId);
-                    if (!v) return null;
-                    const label = v.displayName || v.barcode || "Sản phẩm";
-                    return (
-                      <div key={change.variantId} className="py-1 first:pt-0 last:pb-0">
-                        <div className="font-semibold text-slate-800 truncate" title={label}>{label}</div>
-                        <div className="mt-0.5 flex flex-col gap-0.5 text-[10px] text-slate-600">
-                          {change.dealerChange && (
-                            <div className="flex items-center gap-1">
-                              <span className="font-medium">Đại lý:</span>
-                              <span className="font-semibold text-zinc-600 line-through">{formatVnd(change.dealerChange.oldValue)}</span>
-                              <span className="text-zinc-400">→</span>
-                              <span className={`font-semibold ${change.dealerChange.direction === "increased" ? "text-red-600" : "text-emerald-600"}`}>
-                                {formatVnd(change.dealerChange.newValue)}
-                              </span>
-                            </div>
-                          )}
-                          {change.retailChange && (
-                            <div className="flex items-center gap-1">
-                              <span className="font-medium">Bán lẻ:</span>
-                              <span className="font-semibold text-zinc-600 line-through">{formatVnd(change.retailChange.oldValue)}</span>
-                              <span className="text-zinc-400">→</span>
-                              <span className={`font-semibold ${change.retailChange.direction === "increased" ? "text-red-600" : "text-emerald-600"}`}>
-                                {formatVnd(change.retailChange.newValue)}
-                              </span>
-                            </div>
-                          )}
-                          {!change.dealerChange && !change.retailChange && (
-                            <span className="text-[10px] text-zinc-500 italic">Vừa cập nhật giá</span>
-                          )}
-                        </div>
-                      </div>
-                    );
-                  })}
-                </div>
               </div>
-            )}
- 
-            {isExpanded && (
-              <ProductVariantsCardList
-                productName={p.name}
-                variants={p.variants}
-                images={p.images || []}
-                priceTier={priceTier}
-                isExpanded={isExpanded}
-                recentlyChangedPriceDeltas={recentlyChangedPriceDeltas}
-                initialSelectedVariantId={matchedVariantId}
-              />
-            )}
             </div>
-          </section>
-        );
-      })}
+          );
+        })}
+      </div>
+
+      {/* Product detail popup */}
       {popupProduct && (
-        <div className="fixed inset-0 z-50 hidden items-center justify-center bg-black/45 p-4 lg:flex" onClick={closePopup}>
-          <div className="max-h-[88vh] w-full max-w-4xl overflow-y-auto rounded-2xl bg-white p-4 shadow-2xl" onClick={(e) => e.stopPropagation()}>
-            <div className="mb-3 flex items-start justify-between gap-3">
-              <div className="min-w-0 flex-1">
-                <h3 className="text-lg font-bold text-slate-900">{popupProduct.name}</h3>
-                {(() => {
-                  const firstVariant = popupProduct.variants?.[0];
-                  const weightKg = firstVariant?.weight ? firstVariant.weight / 1000 : null;
-                  const dimensionsText = (firstVariant?.packageLength && firstVariant?.packageWidth && firstVariant?.packageHeight)
-                    ? `${firstVariant.packageLength}x${firstVariant.packageWidth}x${firstVariant.packageHeight} cm`
-                    : null;
-                  if (!weightKg && !dimensionsText) return null;
-                  return (
-                    <div className="mt-1.5 flex flex-wrap items-center gap-2">
-                      {weightKg && (
-                        <span className="inline-flex items-center rounded-full bg-slate-50 border border-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
-                          ⚖️ {weightKg} kg
-                        </span>
+        <div
+          className="fixed inset-0 z-50 flex items-end lg:items-center justify-center bg-black/50 lg:p-4"
+          onClick={closePopup}
+        >
+          <div
+            className="relative w-full lg:max-w-3xl h-[95dvh] lg:h-auto lg:max-h-[92vh] overflow-y-auto rounded-t-2xl lg:rounded-2xl bg-white shadow-2xl overscroll-contain"
+            onClick={(e) => e.stopPropagation()}
+          >
+            {/* Close button */}
+            <button
+              onClick={closePopup}
+              className="absolute top-3 right-3 z-10 h-8 w-8 rounded-full bg-black/10 flex items-center justify-center text-zinc-600 hover:bg-black/20 cursor-pointer"
+            >
+              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+                <path strokeLinecap="round" strokeLinejoin="round" d="M6 18L18 6M6 6l12 12" />
+              </svg>
+            </button>
+
+            <div className="lg:grid lg:grid-cols-2 lg:gap-0">
+              {/* Image gallery */}
+              <div className="relative bg-zinc-50 lg:rounded-l-2xl overflow-hidden">
+                <div className="aspect-square">
+                  {currentImg ? (
+                    <img
+                      src={resolveImageUrl(currentImg.url)}
+                      alt={popupProduct.name}
+                      className="h-full w-full object-contain"
+                    />
+                  ) : (
+                    <div className="h-full w-full flex items-center justify-center text-zinc-300 text-lg">
+                      Không có ảnh
+                    </div>
+                  )}
+                </div>
+                {popupImages.length > 1 && (
+                  <>
+                    <button
+                      onClick={() => setGalleryIdx((i) => (i - 1 + popupImages.length) % popupImages.length)}
+                      className="absolute left-2 top-1/2 -translate-y-1/2 h-8 w-8 rounded-full bg-white/80 shadow flex items-center justify-center hover:bg-white cursor-pointer"
+                    >
+                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M15 19l-7-7 7-7" /></svg>
+                    </button>
+                    <button
+                      onClick={() => setGalleryIdx((i) => (i + 1) % popupImages.length)}
+                      className="absolute right-2 top-1/2 -translate-y-1/2 h-8 w-8 rounded-full bg-white/80 shadow flex items-center justify-center hover:bg-white cursor-pointer"
+                    >
+                      <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M9 5l7 7-7 7" /></svg>
+                    </button>
+                    <div className="absolute bottom-2 right-2 rounded-full bg-black/50 px-2 py-0.5 text-xs text-white font-medium">
+                      {galleryIdx + 1}/{popupImages.length}
+                    </div>
+                  </>
+                )}
+                {/* Thumbnails */}
+                {popupImages.length > 1 && (
+                  <div className="flex gap-1.5 p-2 overflow-x-auto no-scrollbar bg-white lg:bg-zinc-50">
+                    {popupImages.slice(0, 8).map((img, i) => (
+                      <button
+                        key={img.id}
+                        onClick={() => setGalleryIdx(i)}
+                        className={`h-12 w-12 flex-shrink-0 rounded-md overflow-hidden border-2 cursor-pointer ${
+                          i === galleryIdx ? "border-orange-500" : "border-zinc-200"
+                        }`}
+                      >
+                        <img src={resolveImageUrl(img.url)} alt="" className="h-full w-full object-cover" />
+                      </button>
+                    ))}
+                  </div>
+                )}
+              </div>
+
+              {/* Product info + variants */}
+              <div className="p-4 sm:p-5 space-y-4">
+                {/* Name */}
+                <h2 className="text-lg sm:text-xl font-bold text-zinc-900 leading-tight pr-8">
+                  {popupProduct.name}
+                </h2>
+
+                {/* Selected variant pricing */}
+                {selectedVariant && (
+                  <div className="rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-200 px-4 py-3">
+                    <div className="flex items-baseline gap-2 flex-wrap">
+                      <span className="text-2xl font-bold text-orange-600">{fmt(selDp)}</span>
+                      {selRetail > selDp && (
+                        <span className="text-sm text-zinc-400 line-through">{fmt(selRetail)}</span>
                       )}
-                      {dimensionsText && (
-                        <span className="inline-flex items-center rounded-full bg-slate-50 border border-slate-100 px-2 py-0.5 text-xs font-medium text-slate-600">
-                          📦 {dimensionsText}
+                      {selDiscount > 0 && (
+                        <span className="rounded-md bg-red-500 text-white text-xs font-bold px-1.5 py-0.5">
+                          -{selDiscount}%
                         </span>
                       )}
                     </div>
-                  );
-                })()}
+                    <p className="text-xs text-zinc-500 mt-1">
+                      Giá {priceTier === "agent2" ? "Đại lý 2" : "Đại lý 1"} · {selectedVariant.barcode || selectedVariant.displayName || ""}
+                    </p>
+                  </div>
+                )}
+
+                {/* Unified variant list */}
+                <div className="rounded-xl border border-zinc-200 overflow-hidden">
+                  <div className="bg-zinc-50 px-4 py-2 border-b border-zinc-200">
+                    <p className="text-sm font-semibold text-zinc-700">
+                      Phiên bản ({popupProduct.variants.length})
+                    </p>
+                  </div>
+                  <div className="divide-y divide-zinc-100 lg:max-h-[40vh] lg:overflow-y-auto">
+                    {popupProduct.variants.map((v, idx) => {
+                      const dp = (priceTier === "agent1" ? v.agentPrice1 : v.agentPrice2) || 0;
+                      const rp = v.price || 0;
+                      const profit = rp - dp;
+                      const img = getVImg(popupProduct.images, v.imageId);
+                      const isSelected = idx === selectedIdx;
+                      const isAdded = addedId === v.id;
+
+                      return (
+                        <div
+                          key={v.id}
+                          className={`flex items-center gap-3 px-4 py-3 cursor-pointer transition-colors ${
+                            isSelected ? "bg-orange-50/70" : "hover:bg-zinc-50"
+                          }`}
+                          onClick={() => {
+                            setSelectedIdx(idx);
+                            setGalleryIdx(0);
+                          }}
+                        >
+                          {/* Variant image */}
+                          {img ? (
+                            <img
+                              src={resolveImageUrl(img)}
+                              alt=""
+                              className={`h-12 w-12 rounded-lg object-cover flex-shrink-0 border-2 ${
+                                isSelected ? "border-orange-500" : "border-zinc-200"
+                              }`}
+                            />
+                          ) : (
+                            <div
+                              className={`h-12 w-12 rounded-lg bg-zinc-100 flex-shrink-0 border-2 ${
+                                isSelected ? "border-orange-500" : "border-zinc-200"
+                              }`}
+                            />
+                          )}
+
+                          {/* Info */}
+                          <div className="flex-1 min-w-0">
+                            <p className="text-sm font-medium text-zinc-800">
+                              {v.barcode || v.displayName || `#${v.id}`}
+                            </p>
+                            <div className="flex items-center gap-2 mt-0.5">
+                              <span className="text-sm font-bold text-orange-600">{fmt(dp)}</span>
+                              {rp > dp && (
+                                <span className="text-xs text-zinc-400 line-through">{fmt(rp)}</span>
+                              )}
+                            </div>
+                            {profit > 0 && (
+                              <p className="text-xs text-emerald-600 font-medium">
+                                Lời: +{fmt(profit)}
+                              </p>
+                            )}
+                          </div>
+
+                          {/* Add button */}
+                          <button
+                            onClick={(e) => {
+                              e.stopPropagation();
+                              handleAdd(popupProduct, v);
+                            }}
+                            className={`flex-shrink-0 rounded-lg px-3 py-2 text-xs font-semibold transition-all active:scale-95 cursor-pointer ${
+                              isAdded
+                                ? "bg-green-100 text-green-700"
+                                : "bg-orange-100 text-orange-700 hover:bg-orange-200"
+                            }`}
+                          >
+                            {isAdded ? "Đã thêm" : "Thêm"}
+                          </button>
+                        </div>
+                      );
+                    })}
+                  </div>
+                </div>
+
+                {/* Add selected to cart */}
+                {selectedVariant && (
+                  <button
+                    onClick={() => handleAdd(popupProduct, selectedVariant)}
+                    className={`w-full rounded-xl py-3 text-sm font-bold text-white shadow-lg transition-all active:scale-[0.98] cursor-pointer ${
+                      addedId === selectedVariant.id
+                        ? "bg-green-500"
+                        : "bg-gradient-to-r from-orange-500 to-orange-600 hover:from-orange-600 hover:to-orange-700"
+                    }`}
+                  >
+                    {addedId === selectedVariant.id
+                      ? "Đã thêm vào giỏ hàng"
+                      : `Thêm "${selectedVariant.barcode || selectedVariant.displayName || ""}" vào giỏ`}
+                  </button>
+                )}
               </div>
-              <button type="button" onClick={closePopup} className="rounded-md border border-slate-200 px-2 py-1 text-sm font-semibold text-slate-700 hover:bg-slate-50">Đóng</button>
             </div>
-            <ProductVariantsCardList
-              productName={popupProduct.name}
-              variants={popupProduct.variants}
-              images={popupProduct.images || []}
-              priceTier={priceTier}
-              isExpanded
-              recentlyChangedPriceDeltas={recentlyChangedPriceDeltas}
-              initialSelectedVariantId={matchedVariantIds[popupProduct.id] ?? null}
-            />
           </div>
         </div>
       )}
-    </div>
+    </>
   );
 }
