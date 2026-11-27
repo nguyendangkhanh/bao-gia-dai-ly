@@ -109,3 +109,12 @@ body {
 .tm-accent-strip {
   background: linear-gradient(90deg, var(--primary) 0%, #2d6a9f 65%, var(--accent) 100%);
 }
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}

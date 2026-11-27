@@ -1,46 +1,92 @@
-import Link from "next/link";
 import { getProductById } from "@/lib/api";
 import { getSession } from "@/lib/auth";
 import { redirect } from "next/navigation";
+import { resolveImageUrl } from "@/lib/image-url";
+import { getDealerCatalogFromAdmin } from "@/lib/dealer-catalog";
+import ProductDetailClient from "./ProductDetailClient";
 
 export default async function ProductDetailPage({ params }: { params: Promise<{ id: string }> }) {
   const session = await getSession();
   if (!session) redirect("/login");
 
   const { id } = await params;
+
+  if (session.dealerId) {
+    const catalog = await getDealerCatalogFromAdmin(session.dealerId, "");
+    const catalogProduct = catalog.find((p) => String(p.id) === id);
+
+    if (catalogProduct) {
+      const variants = catalogProduct.variants
+        .filter((v: any) => typeof v.dealerPrice === "number" && v.dealerPrice > 0)
+        .map((v: any) => ({
+          id: v.id,
+          displayName: v.displayName || null,
+          sku: v.sku || null,
+          barcode: v.barcode || null,
+          price: v.price || 0,
+          dealerPrice: v.dealerPrice || 0,
+          imageId: v.imageId || null,
+          link: v.link || null,
+          weight: v.weight || null,
+        }));
+
+      return (
+        <ProductDetailClient
+          product={{
+            id: catalogProduct.id,
+            name: catalogProduct.name,
+            vendor: catalogProduct.vendor,
+            description: catalogProduct.description,
+            images: catalogProduct.images.map((img) => ({
+              id: img.id,
+              url: img.url,
+              variantIds: img.variantIds,
+            })),
+          }}
+          variants={variants}
+          priceTier={session.priceTier}
+        />
+      );
+    }
+  }
+
   const product = await getProductById(id);
   const tierKey = session.priceTier === "agent2" ? "agentPrice2" : "agentPrice1";
 
-  const variants = (product.variants || []).filter((v) => {
-    const val = tierKey === "agentPrice2" ? v.agentPrice2 : v.agentPrice1;
-    return typeof val === "number" && val > 0;
-  });
+  const variants = (product.variants || [])
+    .filter((v) => {
+      const val = tierKey === "agentPrice2" ? v.agentPrice2 : v.agentPrice1;
+      return typeof val === "number" && val > 0;
+    })
+    .map((v) => ({
+      id: v.id,
+      displayName: v.displayName,
+      sku: v.sku,
+      barcode: v.barcode,
+      price: v.price || 0,
+      dealerPrice: (tierKey === "agentPrice2" ? v.agentPrice2 : v.agentPrice1) || 0,
+      imageId: v.imageId,
+      link: v.link || null,
+      weight: v.weight || null,
+    }));
+
+  const images = (product.images || []).map((img) => ({
+    id: img.id,
+    url: resolveImageUrl(img.url),
+    variantIds: img.variantIds,
+  }));
 
   return (
-    <main className="mx-auto w-full max-w-6xl p-6 space-y-4">
-      <Link href="/products" className="text-sm underline">← Quay lại danh sách</Link>
-      <h1 className="text-2xl font-semibold">{product.name}</h1>
-      <p className="text-sm text-zinc-600">Vendor: {product.vendor || "-"}</p>
-      <p className="text-sm">{product.description || "Không có mô tả"}</p>
-
-      <section className="space-y-2">
-        <h2 className="text-lg font-semibold">Biến thể</h2>
-        <div className="overflow-x-auto rounded border">
-          <table className="w-full text-sm">
-            <thead className="bg-zinc-50"><tr><th className="p-2 text-left">Tên</th><th className="p-2 text-left">SKU</th><th className="p-2 text-left">Giá lẻ</th><th className="p-2 text-left">{session.priceTier === "agent1" ? "Đại lý 1" : "Đại lý 2"}</th></tr></thead>
-            <tbody>
-              {variants.map((v) => (
-                <tr key={v.id} className="border-t">
-                  <td className="p-2">{v.displayName || "-"}</td>
-                  <td className="p-2">{v.sku || "-"}</td>
-                  <td className="p-2">{(v.price || 0).toLocaleString("vi-VN")}</td>
-                  <td className="p-2">{((session.priceTier === "agent1" ? v.agentPrice1 : v.agentPrice2) || 0).toLocaleString("vi-VN")}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-    </main>
+    <ProductDetailClient
+      product={{
+        id: product.id,
+        name: product.name,
+        vendor: product.vendor,
+        description: product.description,
+        images,
+      }}
+      variants={variants}
+      priceTier={session.priceTier}
+    />
   );
 }

@@ -2,6 +2,7 @@ import "server-only";
 import { sheets as googleSheets, auth as googleAuth } from "googleapis/build/src/apis/sheets";
 import fs from "node:fs/promises";
 import path from "node:path";
+import { getDealersFromAPI } from "@/lib/dealer-api";
 
 export type DealerRecord = {
   name: string;
@@ -10,6 +11,8 @@ export type DealerRecord = {
   pass: string;
   priceTier: "agent1" | "agent2";
 };
+
+const USE_CRM_API = process.env.USE_CRM_API === "true";
 
 const DEALERS_CACHE_FILE = path.join(process.cwd(), ".data", "dealers-cache.json");
 
@@ -100,6 +103,15 @@ let memCache: { dealers: DealerRecord[]; fetchedAt: number } | null = null;
 const MEM_CACHE_TTL_MS = 5 * 60 * 1000; // 5 minutes
 
 export async function getAllDealers(): Promise<DealerRecord[]> {
+  // Switch: nếu USE_CRM_API=true → gọi CRM API, ngược lại → Google Sheets (fallback)
+  if (USE_CRM_API) {
+    return getDealersFromAPI();
+  }
+
+  return getAllDealersFromSheets();
+}
+
+async function getAllDealersFromSheets(): Promise<DealerRecord[]> {
   // 1. Return in-memory cache if still fresh
   if (memCache && Date.now() - memCache.fetchedAt < MEM_CACHE_TTL_MS) {
     return memCache.dealers;

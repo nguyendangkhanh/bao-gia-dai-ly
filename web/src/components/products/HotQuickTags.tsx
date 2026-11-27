@@ -47,7 +47,7 @@ export default function HotQuickTags(_: { tags: string[] }) {
   return (
     <>
       {/* Floating Action Buttons Group */}
-      <div className="fixed right-4 bottom-20 z-30 flex flex-col items-center gap-3 md:right-4 md:bottom-[20%]">
+      <div className="fixed right-4 bottom-24 z-30 flex flex-col items-center gap-3 lg:bottom-[20%]">
         {/* Nút 1: Liên Hệ (nằm phía trên) */}
         <div className="relative">
           {open && (

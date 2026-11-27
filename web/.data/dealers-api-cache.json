@@ -1,0 +1,362 @@
+{
+  "updatedAt": "2026-11-27T06:47:03.425Z",
+  "dealers": [
+    {
+      "name": "Đại Lý Hacom",
+      "shortName": "Đại Lý Hacom",
+      "groupName": "Đại Lý Hacom x Manson (NCC Quốc tế Phúc Hưng)",
+      "pass": "25c71b82d603e4fe5f45fb326d65b545059417cd1eb17104567640066b4b280a",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Laviehome",
+      "shortName": "Đại Lý Laviehome",
+      "groupName": "Laviehome _ Manson",
+      "pass": "c4318372f98f4c46ed3a32c16ee4d7a76c832886d887631c0294b3314f34edf1",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Star DakLak",
+      "shortName": "Đại Lý Star DakLak",
+      "groupName": "STAR DAKLAK x MANSON",
+      "pass": "f355b1d96a6a42209933ca32f9f480168389e2731e1a7435eb9e4fd1c7d76dcf",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Tin Học Ngôi Sao",
+      "shortName": "Đại Lý Tin Học Ngôi Sao",
+      "groupName": "TIN HỌC NGÔI SAO X THE MANSON",
+      "pass": "78da51032fbdb4438bf362dfd19bd61e8757d3dc4a1a1a718f158c3fc61598a5",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Luxvie",
+      "shortName": "Đại Lý Luxvie",
+      "groupName": "LUXVIE - MANSON",
+      "pass": "8bc50c9c9445dc475374722bd8c7d76a252f20407de92efa25616df76652c044",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Mega",
+      "shortName": "Đại Lý Mega",
+      "groupName": "Manson - Mega Đà Nẵng",
+      "pass": "bf0a705fa0ed108a2778e052b2581f21697e04546d6089515508391f8d98575c",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Nguyễn Vũ",
+      "shortName": "Đại Lý Nguyễn Vũ",
+      "groupName": "Đại lý Nguyenvu.store - The Manson 0988448311",
+      "pass": "Aa123456",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Think",
+      "shortName": "Đại Lý Think",
+      "groupName": "Manson x Think | Đặt hàng",
+      "pass": "a74349973636ba4c72657cb0cf4ea5cd3eb62af83c20368d4446f69d621e5cc4",
+      "priceTier": "agent2"
+    },
+    {
+      "name": "Đại Lý Nội Thất Văn Phòng HN",
+      "shortName": "Đại Lý Nội Thất Văn Phòng HN",
+      "groupName": "Đại Lý - Nội Thất Văn Phòng HN",
+      "pass": "dececa6dc86541516231f39fb6152485fed41ab7b5439f63121aa09cb69c8418",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý MyGear",
+      "shortName": "Đại lý MyGear",
+      "groupName": "Đại lý MyGear x TheManson",
+      "pass": "75fd76783056fdb3b961d5598bfbb3245506fc2ea73e4fc4a2de8a91c08eadc6",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Techspace",
+      "shortName": "Đại Lý Techspace",
+      "groupName": "Đại Lý Techspace x Manson",
+      "pass": "29b7f985371b6c48e346f33dc89e115bb108663421ac0cef9222899a6ec3c5bc",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "VDStoreHCM",
+      "shortName": "VDStoreHCM",
+      "groupName": "Đại Lý VDStoreHCM - The Manson",
+      "pass": "ca1c7d6adebba24dcf75a25698cf2d61a0d42d9f8a3d8056a326c8fbb0d1096e",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Truyện",
+      "shortName": "Đại Lý Truyện",
+      "groupName": "Đại Lý Truyện",
+      "pass": "5077407e9eeb0ab7e5755810666780c505751f7d474223d654e5bcbd9f96563c",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Minh Tuấn",
+      "shortName": "Đại Lý Minh Tuấn",
+      "groupName": "Đại Lý Minh Tuấn Gaming",
+      "pass": "4f77eb605733b4e116bab0aba7f98c2713da5b416f869d0be6dd216848f6c7dd",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý New Gear",
+      "shortName": "Đại Lý New Gear",
+      "groupName": "Đại Lý New Gear - The Manson",
+      "pass": "40da692b9cb5ec1a1c59edc55133f2bba65b5c15f98a39ccc9bc61c6661e3001",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý VT Gear",
+      "shortName": "Đại lý VT Gear",
+      "groupName": "Đại lý VT Gear x TheManson",
+      "pass": "db36bc33c96e20ff8c8de5355744ba7bf6309ef0070f2c0534fce6456720009a",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý The Gioi Gear",
+      "shortName": "Đại lý The Gioi Gear",
+      "groupName": "Đại lý The Gioi Gear - The Manson",
+      "pass": "907efeead82ab478a58b244e9ff466081c5a6f4ffe64a6509c3f35e47c971260",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý Lam Nguyen",
+      "shortName": "Đại lý Lam Nguyen",
+      "groupName": "Đại lý Lam Nguyen x The Manson 0968121186",
+      "pass": "a3a5954f8fb284a70a0bbc7cedd9572fcfc3419e64ed8b654074ee7a4067de10",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý H'Furni",
+      "shortName": "Đại Lý H'Furni",
+      "groupName": "Đại Lý Nội Thất H'Furni - Nha Trang X The Manson",
+      "pass": "bf65635493e7d9ed24ee13904d4bc1919b4366b0fd587d228fd78a5204da41c1",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý Anh Đức Digital",
+      "shortName": "Đại lý Anh Đức Digital",
+      "groupName": "Đại lý Anh Đức Digital ĐN X The Manson",
+      "pass": "39553511da60fbf1c6b7d6fd46e908f14b124db97f3cf557b2d99159b1c21511",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Anh Tú",
+      "shortName": "Đại Lý Anh Tú",
+      "groupName": "Đại Lý Anh Tú Hà Nội X Manson",
+      "pass": "b3db2e687dea90a9065ea8eac075c095f435a648f759a429e87699f66adb3830",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý moon.store",
+      "shortName": "Đại lý moon.store",
+      "groupName": "Đại lý moon.store Manson",
+      "pass": "81cff4e5ff3b9ae658bfcf47e2320d76d4cc8b28850fc63b67f6a28973b027a7",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Cybershop",
+      "shortName": "Đại Lý Cybershop",
+      "groupName": "Cybershop X TheManson",
+      "pass": "f059cbe7831f2dcea81c4a519c2bbfff1295c2080301120d220d58f47b8ab78d",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Đăng Quang",
+      "shortName": "Đại Lý Đăng Quang",
+      "groupName": "Đại Lý Máy Tính Đăng Quang - The Manson",
+      "pass": "f79fa1f880dd37b1c8c4015e251565685f75fb2c38a2fab21cc0ac87616d334c",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Tongkhoghevanphong",
+      "shortName": "Tongkhoghevanphong",
+      "groupName": "Tongkhoghevanphong x Manson",
+      "pass": "30c48225a63a7852463e002d57070847604020425e891ce46777677c76428c21",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý Sướng",
+      "shortName": "Đại lý Sướng",
+      "groupName": "Đại lý Sướng",
+      "pass": "6a79061154e0960bede5d472798ff0342f0a0d746b9a79d8e94bdde009d8a78f",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Combat VN",
+      "shortName": "Đại Lý Combat VN",
+      "groupName": "TheManson x COMBAT VN",
+      "pass": "5b856cd5edf0f1a8f84a93c25ee9e6d3f81f10ab341548d939ff814fb55484d4",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Azaudio",
+      "shortName": "Đại Lý Azaudio",
+      "groupName": "Manson - Azaudio (2023)",
+      "pass": "ee559367f3b0b91386eb24996d8960a945c630bbae53950d48f503dd9022ff94",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Live Phương Hoa BG",
+      "shortName": "Live Phương Hoa BG",
+      "groupName": "Phương Hoa Bg, Duy, Ngọc Quỳnh, The Manson",
+      "pass": "1bc1f896fdfc93ec136ec507cbea447d6478867fac31b0dd248460ece4f88b4d",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Nội Thất Cơ Khí - a Vui",
+      "shortName": "Nội Thất Cơ Khí - a Vui",
+      "groupName": "aVui",
+      "pass": "c7a4809438c65c473f01cc99ba3b806f6e62889ef90a880123dd853e49548b2c",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Coptrontech",
+      "shortName": "Coptrontech",
+      "groupName": "Coptrontech",
+      "pass": "10cb0331632002ac7946f33f8ae1145a568d21004cf3511c93001a068453234a",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "mtcomputer",
+      "shortName": "mtcomputer",
+      "groupName": "mtcomputer",
+      "pass": "a4c1083e3a3c945e266c450973e7a220db7f520253ff7558a34d3ab842bab38d",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "ghevanphongdanang",
+      "shortName": "ghevanphongdanang",
+      "groupName": "ghevanphongdanang",
+      "pass": "20692f02c80ad086e90e487ecd94704cc8e479ae4daebaf9f6af4e2a8b1084be",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Alex VGS",
+      "shortName": "Alex VGS",
+      "groupName": "Alex x Manson",
+      "pass": "e3f961a998c170860de4cab5c8f9548522a1938d6599cf40f827333b503d8eed",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Xlap",
+      "shortName": "Xlap",
+      "groupName": "Xlap",
+      "pass": "ff97870a60a165b43ec1e72966044a9f655ffc12c08a9c0d92b716efa1f98531",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại lý Mộc Phương",
+      "shortName": "Đại lý Mộc Phương",
+      "groupName": "Đại lý Mộc Phương - The Manson (HUY)",
+      "pass": "035be96088e9e56717300d5177370d76792a16cc8cc3e62a46891be2271f5314",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Zenka",
+      "shortName": "Đại Lý Zenka",
+      "groupName": "Đại Lý The Zenka - The Manson (HUY)",
+      "pass": "342b2445f8e929c5d39d193bae7d6429551c9a12c373bcbf477cc7562b14309f",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Long ikea",
+      "shortName": "Đại Lý Long ikea",
+      "groupName": "Đại Lý Long Ikea - The Manson (HUY)",
+      "pass": "d51f85a627bf0c21ae370f9b7331100770c338e0d4d5f38f32a2754341265f42",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Huy",
+      "shortName": "Huy",
+      "groupName": "HUY XEM",
+      "pass": "bf6d8d419c5ced5e391949b6161053109b4b989d1199cd4c86202b00cb2b193f",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Chung",
+      "shortName": "Đại Lý Chung",
+      "groupName": "Đại Lý Chung - The Manson (HUY)",
+      "pass": "7ae689e1368987b04056bd3544fc72f57192abb7166939e11814f1c3f1f081b4",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Thịnh",
+      "shortName": "Đại Lý Thịnh",
+      "groupName": "Đại Lý Thịnh - The Manson (HUY)",
+      "pass": "c7e481b6fc92d0aa1610d0fdad03c22cd89c2243954c101128ed2211b0ab0c42",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Mộc Thanh Thanh",
+      "shortName": "Đại Lý Mộc Thanh Thanh",
+      "groupName": "Đại lý Mộc Thanh Thanh - The Manson (HUY)",
+      "pass": "019b89aa7f2a23591fb76b59909abe4dfa8eb4b266cdab14fce490095cb21900",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Vũ Xuyến",
+      "shortName": "Đại Lý Vũ Xuyến",
+      "groupName": "Đại Lý Vũ Xuyến - The Manson (HUY)",
+      "pass": "25afb4507ec82eb20faf025e0079b64e88a30ac1ec9ac1cb765e12455f4baee2",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Cường",
+      "shortName": "Đại Lý Cường",
+      "groupName": "Đại lý Cường - The Manson (HUY)",
+      "pass": "9e1e20b70816dd39cb57354d5a7b9f78ac8b643e03be18e38921bcb25cd197d7",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Nhật Minh",
+      "shortName": "Đại Lý Nhật Minh",
+      "groupName": "Đại Lý Nhật Minh - Manson (HUY)",
+      "pass": "18853a30937a5611aa689778810c596afb189fda54f47c83332bfba837231592",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Vinaoffice",
+      "shortName": "Đại Lý Vinaoffice",
+      "groupName": "Đại lý Vinaoffice - The Manson (HUY)",
+      "pass": "5ac3ac4e6ea03927f622d21f41a15036e379977beff87f477b2781e9cf253cbe",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Vũ",
+      "shortName": "Đại Lý Vũ",
+      "groupName": "Đại Lý Vũ - The Manson (HUY)",
+      "pass": "2e01527c8f1e1875e45910de0bb829a06cf5d1ba0939030c0334c9993706a1ea",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Giang",
+      "shortName": "Đại Lý Giang",
+      "groupName": "Đại lý Giang - The Manson (HUY)",
+      "pass": "91fdf38c3bb5c676e35b1a3b9306635f14c07421eb94f37cb5940f25e10cc8e0",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Thành",
+      "shortName": "Đại Lý Thành",
+      "groupName": "Đại Lý Thành - The Manson (HUY)",
+      "pass": "4738ad49e9a111d832189708cb6f8ba0af9078bb1f96772e55c470afe09ab30b",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Thanh Hòa",
+      "shortName": "Đại Lý Thanh Hòa",
+      "groupName": "Đại Lý Thanh Hoà - The Manson (HUY)",
+      "pass": "1655844e2112c56b39331d4600d1ce39025c39d7fd4aaf93bee4b12bd3ba9d31",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Đại Lý Hoàn",
+      "shortName": "Đại Lý Hoàn",
+      "groupName": "Đại lý Hoàn - The Manson (HUY)",
+      "pass": "f65ca5267eb44b857810dbc6ce1983e9f9a69991cea78a6f23d6b3d436a3e34f",
+      "priceTier": "agent1"
+    }
+  ]
+}

@@ -21,6 +21,8 @@ export interface CheckoutData {
     ward: string;
     district: string;
     city: string;
+    provinceCode?: number | null;
+    wardCode?: number | null;
   };
   requiresInstallation: boolean;
   installationNotes?: string;
