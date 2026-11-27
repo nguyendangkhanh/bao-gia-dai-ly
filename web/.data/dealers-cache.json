@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-10-31T01:56:24.590Z",
+  "updatedAt": "2026-11-26T10:27:10.589Z",
   "dealers": [
     {
       "name": "Đại lý Hoàn - The Manson (HUY)",
@@ -93,6 +93,13 @@
       "priceTier": "agent1"
     },
     {
+      "name": "Đại Lý Long Ikea - The Manson (HUY)",
+      "shortName": "Đại Lý Long ikea",
+      "groupName": "Đại Lý Long Ikea - The Manson (HUY)",
+      "pass": "longikea2026",
+      "priceTier": "agent1"
+    },
+    {
       "name": "Đại Lý The Zenka - The Manson (HUY)",
       "shortName": "Đại Lý Zenka",
       "groupName": "Đại Lý The Zenka - The Manson (HUY)",
@@ -104,6 +111,13 @@
       "shortName": "Đại lý Mộc Phương",
       "groupName": "Đại lý Mộc Phương - The Manson (HUY)",
       "pass": "mocphuong2026",
+      "priceTier": "agent1"
+    },
+    {
+      "name": "Xlap",
+      "shortName": "Xlap",
+      "groupName": "Xlap",
+      "pass": "xlap2026",
       "priceTier": "agent1"
     },
     {

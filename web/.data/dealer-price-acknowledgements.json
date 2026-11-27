@@ -992,6 +992,518 @@
           }
         }
       ]
+    },
+    {
+      "dealerShortName": "Huy",
+      "snapshotVersion": "2026-11-03T15:15:13.276Z",
+      "priceTier": "agent1",
+      "acknowledgedAt": "2026-11-03T15:15:20.422Z",
+      "changedVariantIds": [
+        1572,
+        1573
+      ],
+      "changes": [
+        {
+          "variantId": 1572,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 12900000,
+            "newValue": 11200000,
+            "amount": 1700000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1573,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 13500000,
+            "newValue": 11200000,
+            "amount": 2300000,
+            "direction": "decreased"
+          }
+        }
+      ]
+    },
+    {
+      "dealerShortName": "Đại Lý Thành",
+      "snapshotVersion": "2026-11-04T05:32:30.061Z",
+      "priceTier": "agent1",
+      "acknowledgedAt": "2026-11-04T05:32:53.167Z",
+      "changedVariantIds": [
+        1759,
+        1760
+      ],
+      "changes": [
+        {
+          "variantId": 1759,
+          "retailChange": {
+            "oldValue": null,
+            "newValue": 100000,
+            "amount": 100000,
+            "direction": "increased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1760,
+          "retailChange": {
+            "oldValue": null,
+            "newValue": 100000,
+            "amount": 100000,
+            "direction": "increased"
+          },
+          "dealerChange": null
+        }
+      ]
+    },
+    {
+      "dealerShortName": "Đại Lý Luxvie",
+      "snapshotVersion": "2026-11-06T08:32:54.957Z",
+      "priceTier": "agent2",
+      "acknowledgedAt": "2026-11-06T08:33:04.130Z",
+      "changedVariantIds": [
+        1983
+      ],
+      "changes": [
+        {
+          "variantId": 1983,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 140000,
+            "amount": 140000,
+            "direction": "increased"
+          }
+        }
+      ]
+    },
+    {
+      "dealerShortName": "Đại lý Lam Nguyen",
+      "snapshotVersion": "2026-11-24T06:06:40.072Z",
+      "priceTier": "agent1",
+      "acknowledgedAt": "2026-11-24T06:06:48.251Z",
+      "changedVariantIds": [
+        1483,
+        1484,
+        1485,
+        1482,
+        1467,
+        1468,
+        1497,
+        1492,
+        1498,
+        1493,
+        1499,
+        1495,
+        1496
+      ],
+      "changes": [
+        {
+          "variantId": 1483,
+          "retailChange": {
+            "oldValue": 18300000,
+            "newValue": 16450000,
+            "amount": 1850000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1484,
+          "retailChange": {
+            "oldValue": 18300000,
+            "newValue": 16450000,
+            "amount": 1850000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1485,
+          "retailChange": {
+            "oldValue": 18300000,
+            "newValue": 16450000,
+            "amount": 1850000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1482,
+          "retailChange": {
+            "oldValue": 16900000,
+            "newValue": 15200000,
+            "amount": 1700000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1467,
+          "retailChange": {
+            "oldValue": 16900000,
+            "newValue": 15200000,
+            "amount": 1700000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1468,
+          "retailChange": {
+            "oldValue": 16900000,
+            "newValue": 15200000,
+            "amount": 1700000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1497,
+          "retailChange": {
+            "oldValue": 21300000,
+            "newValue": 19150000,
+            "amount": 2150000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1492,
+          "retailChange": {
+            "oldValue": 12900000,
+            "newValue": 11600000,
+            "amount": 1300000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1498,
+          "retailChange": {
+            "oldValue": 19900000,
+            "newValue": 17900000,
+            "amount": 2000000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1493,
+          "retailChange": {
+            "oldValue": 14300000,
+            "newValue": 12850000,
+            "amount": 1450000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1499,
+          "retailChange": {
+            "oldValue": 21300000,
+            "newValue": 19150000,
+            "amount": 2150000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1495,
+          "retailChange": {
+            "oldValue": 14300000,
+            "newValue": 12850000,
+            "amount": 1450000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        },
+        {
+          "variantId": 1496,
+          "retailChange": {
+            "oldValue": 19900000,
+            "newValue": 17900000,
+            "amount": 2000000,
+            "direction": "decreased"
+          },
+          "dealerChange": null
+        }
+      ]
+    },
+    {
+      "dealerShortName": "Đại Lý Luxvie",
+      "snapshotVersion": "2026-11-25T04:04:03.795Z",
+      "priceTier": "agent2",
+      "acknowledgedAt": "2026-11-25T04:04:19.149Z",
+      "changedVariantIds": [
+        2495,
+        2496,
+        2497,
+        2498,
+        2499,
+        2500,
+        2501,
+        2502,
+        2503,
+        2504,
+        2505,
+        2506,
+        2507,
+        2508,
+        2509,
+        2510,
+        2511,
+        2512,
+        2513,
+        2514,
+        2515,
+        2516,
+        2517,
+        2518
+      ],
+      "changes": [
+        {
+          "variantId": 2495,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2496,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2497,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2498,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2499,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2500,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2501,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2502,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2503,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2504,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2505,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2506,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2507,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2508,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2509,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2510,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2511,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2512,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2513,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2514,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2515,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2516,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7250000,
+            "amount": 7250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2517,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7350000,
+            "amount": 7350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2518,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        }
+      ]
     }
   ]
 }

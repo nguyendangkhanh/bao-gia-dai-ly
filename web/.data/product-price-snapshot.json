@@ -1,6 +1,6 @@
 {
-  "version": "2026-10-31T03:19:05.664Z",
-  "createdAt": "2026-10-31T03:19:05.664Z",
+  "version": "2026-11-25T04:04:03.795Z",
+  "createdAt": "2026-11-25T04:04:03.795Z",
   "products": [
     {
       "productId": 2,
@@ -256,15 +256,6 @@
           "agentPrice2": 200000
         },
         {
-          "variantId": 23,
-          "sku": "FR08",
-          "barcode": "Kê Chân FR08 Đen",
-          "displayName": "Fr08 Đen",
-          "price": 255000,
-          "agentPrice1": 180000,
-          "agentPrice2": 170000
-        },
-        {
           "variantId": 25,
           "sku": "FR09GREY",
           "barcode": "Kê Chân FR09 Xám",
@@ -272,6 +263,15 @@
           "price": 395000,
           "agentPrice1": 255000,
           "agentPrice2": 245000
+        },
+        {
+          "variantId": 23,
+          "sku": "FR08",
+          "barcode": "FR08 Đen",
+          "displayName": "Fr08 Đen",
+          "price": 255000,
+          "agentPrice1": 180000,
+          "agentPrice2": 170000
         }
       ]
     },
@@ -484,7 +484,7 @@
       "productName": "Herman Miller Aeron Size B",
       "variants": [
         {
-          "variantId": 1892,
+          "variantId": 2555,
           "sku": "HMCNGRP",
           "barcode": "HMCNGRP",
           "displayName": "Nylon - Graphite xám chì",
@@ -493,7 +493,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1893,
+          "variantId": 2556,
           "sku": "HMCNMW",
           "barcode": "HMCNMW",
           "displayName": "Nylon - Mineral White",
@@ -502,7 +502,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1894,
+          "variantId": 2557,
           "sku": "HMHKGRC",
           "barcode": "HMHKGRC",
           "displayName": "Metal - Carbon",
@@ -511,7 +511,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1895,
+          "variantId": 2558,
           "sku": "HMCOGRP",
           "barcode": "HMCOGRP",
           "displayName": "Aluminium - Graphite xám chì",
@@ -520,7 +520,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1896,
+          "variantId": 2559,
           "sku": "HMCOC",
           "barcode": "HMCOC",
           "displayName": "Aluminium  - Carbon",
@@ -529,7 +529,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1897,
+          "variantId": 2560,
           "sku": "HMCOBL",
           "barcode": "HMCOBL",
           "displayName": "Aluminium  - Onyx",
@@ -538,7 +538,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1898,
+          "variantId": 2561,
           "sku": "HMCOMW",
           "barcode": "HMCOMW",
           "displayName": "Aluminium  - Mineral White",
@@ -577,22 +577,22 @@
       "productName": "Ergohuman Enjoy Basic 2",
       "variants": [
         {
-          "variantId": 53,
-          "sku": "EGENJOYBASIC2BLACK",
-          "barcode": "Ergohuman Enjoy Basic 2 Đen Lưới Đen",
-          "displayName": "Khung Đen Lưới Đen",
+          "variantId": 2388,
+          "sku": "EGENJOYBASIC2GREY",
+          "barcode": "EGENJOYBASIC2GREY",
+          "displayName": "Enjoy Basic 2 Đen Lưới Xám",
           "price": 7050000,
-          "agentPrice1": 5600000,
-          "agentPrice2": 5400000
+          "agentPrice1": null,
+          "agentPrice2": null
         },
         {
-          "variantId": 54,
-          "sku": "EGENJOYBASIC2GREY",
-          "barcode": "Ergohuman Enjoy Basic 2 Đen Lưới Xám",
-          "displayName": "Khung Đen Lưới Xám",
+          "variantId": 2387,
+          "sku": "EGENJOYBASIC2BLACK",
+          "barcode": "EGENJOYBASIC2BLACK",
+          "displayName": "Enjoy Basic 2 Đen Lưới Đen",
           "price": 7050000,
-          "agentPrice1": 5600000,
-          "agentPrice2": 5400000
+          "agentPrice1": null,
+          "agentPrice2": null
         }
       ]
     },
@@ -1075,15 +1075,6 @@
           "agentPrice2": 7000000
         },
         {
-          "variantId": 1572,
-          "sku": "E3-ULTRA-AI-DEN-GC",
-          "barcode": "Hbada E3 Ultra AI  + Gác Chân Màu Graphite",
-          "displayName": null,
-          "price": 12900000,
-          "agentPrice1": 12900000,
-          "agentPrice2": 12900000
-        },
-        {
           "variantId": 98,
           "sku": "X7SmartElectric",
           "barcode": "Manson X7 Smart Electric Xám",
@@ -1093,13 +1084,22 @@
           "agentPrice2": 15000000
         },
         {
+          "variantId": 1572,
+          "sku": "E3-ULTRA-AI-DEN-GC",
+          "barcode": "Hbada E3 Ultra AI  + Gác Chân Màu Graphite",
+          "displayName": null,
+          "price": 12900000,
+          "agentPrice1": 11200000,
+          "agentPrice2": 11200000
+        },
+        {
           "variantId": 1573,
           "sku": "E3-ULTRA-AI-XAM-GC",
           "barcode": "Hbada E3 Ultra AI + Gác Chân Màu Mineral White",
           "displayName": null,
           "price": 13500000,
-          "agentPrice1": 13500000,
-          "agentPrice2": 13500000
+          "agentPrice1": 11200000,
+          "agentPrice2": 11200000
         }
       ]
     },
@@ -1765,16 +1765,7 @@
           "displayName": "Đen",
           "price": 2800000,
           "agentPrice1": 2300000,
-          "agentPrice2": 2250000
-        },
-        {
-          "variantId": 924,
-          "sku": "E3LITE-LUOI-HONG",
-          "barcode": "E3 Lite Lưới Hồng",
-          "displayName": "Hồng",
-          "price": 2800000,
-          "agentPrice1": 2300000,
-          "agentPrice2": 2250000
+          "agentPrice2": 2300000
         },
         {
           "variantId": 925,
@@ -1783,7 +1774,16 @@
           "displayName": "Xanh Lá",
           "price": 2800000,
           "agentPrice1": 2300000,
-          "agentPrice2": 2250000
+          "agentPrice2": 2300000
+        },
+        {
+          "variantId": 924,
+          "sku": "E3LITE-LUOI-HONG",
+          "barcode": "E3 Lite Lưới Hồng",
+          "displayName": "Hồng",
+          "price": 2800000,
+          "agentPrice1": 2300000,
+          "agentPrice2": 2300000
         },
         {
           "variantId": 926,
@@ -1792,7 +1792,7 @@
           "displayName": "Xám",
           "price": 2800000,
           "agentPrice1": 2300000,
-          "agentPrice2": 2250000
+          "agentPrice2": 2300000
         }
       ]
     },
@@ -1801,7 +1801,7 @@
       "productName": "Tựa lưng công thái học Manson FlexBack",
       "variants": [
         {
-          "variantId": 1921,
+          "variantId": 2595,
           "sku": "FLEXBACK-GREY",
           "barcode": "Flexback Xám",
           "displayName": "Flexback Xám",
@@ -1810,7 +1810,7 @@
           "agentPrice2": null
         },
         {
-          "variantId": 1922,
+          "variantId": 2596,
           "sku": "FLEXBACK-BLACK",
           "barcode": "Flexback Đen",
           "displayName": "Flexback Đen",
@@ -1962,28 +1962,28 @@
       "productName": "Bánh Xe DeskCasters",
       "variants": [
         {
-          "variantId": 1914,
+          "variantId": 2574,
           "sku": "DeskCasters-Black",
-          "barcode": null,
-          "displayName": "Đen",
+          "barcode": "Bánh xe DeskCaster Đen",
+          "displayName": "Bánh xe DeskCaster Đen",
           "price": 250000,
           "agentPrice1": null,
           "agentPrice2": null
         },
         {
-          "variantId": 1915,
+          "variantId": 2575,
           "sku": "DeskCasters-White",
-          "barcode": null,
-          "displayName": "Trắng",
+          "barcode": "Bánh xe DeskCaster Trắng",
+          "displayName": "Bánh xe DeskCaster Trắng",
           "price": 250000,
           "agentPrice1": null,
           "agentPrice2": null
         },
         {
-          "variantId": 1916,
+          "variantId": 2576,
           "sku": "DeskCasters-Pro-Black",
-          "barcode": null,
-          "displayName": "DeskCasters Pro",
+          "barcode": "Bánh xe DeskCaster Pro",
+          "displayName": "Bánh xe DeskCaster Pro",
           "price": 390000,
           "agentPrice1": null,
           "agentPrice2": null
@@ -1997,7 +1997,7 @@
         {
           "variantId": 1722,
           "sku": "StandGo-NH-Black&MB-STANDGO-TRANG-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Đen Mặt Trắng 0.4m x 0.7m",
           "displayName": "Chân Bàn Đen / Trắng 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2006,7 +2006,7 @@
         {
           "variantId": 1723,
           "sku": "StandGo-NH-Black&MB-STANDGO-DEN-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Đen Mặt Đen 0.4m x 0.7m",
           "displayName": "Chân Bàn Đen / Đen 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2015,7 +2015,7 @@
         {
           "variantId": 1724,
           "sku": "StandGo-NH-Black&MB-STANDGO-VANGO-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Đen Mặt Vân Gỗ 0.4m x 0.7m",
           "displayName": "Chân Bàn Đen / Vân Gỗ 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2024,7 +2024,7 @@
         {
           "variantId": 1725,
           "sku": "StandGo-NH-Black&MB-STANDGO-SOI-OAK-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Đen Mặt Sồi Oak 0.4m x 0.7m",
           "displayName": "Chân Bàn Đen / Sồi Oak 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2069,7 +2069,7 @@
         {
           "variantId": 1730,
           "sku": "StandGo-NH-White&MB-STANDGO-TRANG-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Trắng Mặt Trắng 0.4m x 0.7m",
           "displayName": "Chân Bàn Trắng / Trắng 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2078,7 +2078,7 @@
         {
           "variantId": 1731,
           "sku": "StandGo-NH-White&MB-STANDGO-DEN-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Trắng Mặt Đen 0.4m x 0.7m",
           "displayName": "Chân Bàn Trắng / Đen 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2087,7 +2087,7 @@
         {
           "variantId": 1732,
           "sku": "StandGo-NH-White&MB-STANDGO-VANGO-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Trắng Mặt Vân Gỗ 0.4m x 0.7m",
           "displayName": "Chân Bàn Trắng / Vân Gỗ 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2096,7 +2096,7 @@
         {
           "variantId": 1733,
           "sku": "StandGo-NH-White&MB-STANDGO-SOI-OAK-4070",
-          "barcode": null,
+          "barcode": "Combo Bàn Standgo Chân Trắng Mặt Sồi Oak 0.4m x 0.7m",
           "displayName": "Chân Bàn Trắng / Sồi Oak 0.4m x 0.7m",
           "price": 1250000,
           "agentPrice1": 850000,
@@ -2332,7 +2332,7 @@
           "sku": "MB-STANDGO-DEN-4070",
           "barcode": null,
           "displayName": "Không Mua Chân / Đen 0.4m x 0.7m",
-          "price": null,
+          "price": 100000,
           "agentPrice1": null,
           "agentPrice2": null
         },
@@ -2341,7 +2341,7 @@
           "sku": "MB-STANDGO-VANGO-4070",
           "barcode": null,
           "displayName": "Không Mua Chân / Vân Gỗ 0.4m x 0.7m",
-          "price": null,
+          "price": 100000,
           "agentPrice1": null,
           "agentPrice2": null
         },
@@ -2448,38 +2448,11 @@
       "productName": "Libernovo Omni Dynamic",
       "variants": [
         {
-          "variantId": 1467,
-          "sku": "LOD-BLACK",
-          "barcode": "Libernovo Đen",
-          "displayName": "Midnight Black",
-          "price": 16900000,
-          "agentPrice1": 15500000,
-          "agentPrice2": 15500000
-        },
-        {
-          "variantId": 1468,
-          "sku": "LOD-GREY",
-          "barcode": "Libernovo Xám",
-          "displayName": "Space Grey",
-          "price": 16900000,
-          "agentPrice1": 15500000,
-          "agentPrice2": 15500000
-        },
-        {
-          "variantId": 1482,
-          "sku": "LOD-GREEN",
-          "barcode": "Libernovo Xanh",
-          "displayName": null,
-          "price": 16900000,
-          "agentPrice1": 15500000,
-          "agentPrice2": 15500000
-        },
-        {
           "variantId": 1483,
           "sku": "LOD-BLACK&libernovo-stepsync-footrest-black",
           "barcode": "Libernovo Đen Kèm Gác Chân",
           "displayName": null,
-          "price": 18300000,
+          "price": 16450000,
           "agentPrice1": 16500000,
           "agentPrice2": 16500000
         },
@@ -2488,7 +2461,7 @@
           "sku": "LOD-GREY&libernovo-stepsync-footrest-white",
           "barcode": "Libernovo Xám Kèm Gác Chân",
           "displayName": null,
-          "price": 18300000,
+          "price": 16450000,
           "agentPrice1": 16500000,
           "agentPrice2": 16500000
         },
@@ -2497,27 +2470,81 @@
           "sku": "LOD-GREEN&libernovo-stepsync-footrest-green",
           "barcode": "Libernovo Xanh Kèm Gác Chân",
           "displayName": null,
-          "price": 18300000,
+          "price": 16450000,
           "agentPrice1": 16500000,
           "agentPrice2": 16500000
+        },
+        {
+          "variantId": 1482,
+          "sku": "LOD-GREEN",
+          "barcode": "Libernovo Xanh",
+          "displayName": null,
+          "price": 15200000,
+          "agentPrice1": 15500000,
+          "agentPrice2": 15500000
+        },
+        {
+          "variantId": 1467,
+          "sku": "LOD-BLACK",
+          "barcode": "Libernovo Đen",
+          "displayName": "Midnight Black",
+          "price": 15200000,
+          "agentPrice1": 15500000,
+          "agentPrice2": 15500000
+        },
+        {
+          "variantId": 1468,
+          "sku": "LOD-GREY",
+          "barcode": "Libernovo Xám",
+          "displayName": "Space Grey",
+          "price": 15200000,
+          "agentPrice1": 15500000,
+          "agentPrice2": 15500000
+        },
+        {
+          "variantId": 1497,
+          "sku": "PRO-BLACK&libernovo-stepsync-footrest-black",
+          "barcode": "Libernovo PRO Đen Kèm Gác Chân",
+          "displayName": null,
+          "price": 19150000,
+          "agentPrice1": 19200000,
+          "agentPrice2": 19200000
         },
         {
           "variantId": 1492,
           "sku": "SE-BLACK",
           "barcode": "Libernovo SE Đen",
           "displayName": null,
-          "price": 12900000,
+          "price": 11600000,
           "agentPrice1": 11500000,
           "agentPrice2": 11500000
+        },
+        {
+          "variantId": 1498,
+          "sku": "PRO-GREY",
+          "barcode": "Libernovo PRO Xám",
+          "displayName": null,
+          "price": 17900000,
+          "agentPrice1": 18200000,
+          "agentPrice2": 18200000
         },
         {
           "variantId": 1493,
           "sku": "SE-BLACK&libernovo-stepsync-footrest-black",
           "barcode": "Libernovo SE Đen Kèm Gác Chân",
           "displayName": null,
-          "price": 14300000,
+          "price": 12850000,
           "agentPrice1": 12500000,
           "agentPrice2": 12500000
+        },
+        {
+          "variantId": 1499,
+          "sku": "PRO-GREY&libernovo-stepsync-footrest-white",
+          "barcode": "Libernovo PRO Xám Kèm Gác Chân",
+          "displayName": null,
+          "price": 19150000,
+          "agentPrice1": 19200000,
+          "agentPrice2": 19200000
         },
         {
           "variantId": 1494,
@@ -2533,7 +2560,7 @@
           "sku": "SE-GREY&libernovo-stepsync-footrest-white",
           "barcode": "Libernovo SE Xám Kèm Gác Chân",
           "displayName": null,
-          "price": 14300000,
+          "price": 12850000,
           "agentPrice1": 12500000,
           "agentPrice2": 12500000
         },
@@ -2542,36 +2569,9 @@
           "sku": "PRO-BLACK",
           "barcode": "Libernovo PRO Đen",
           "displayName": null,
-          "price": 19900000,
+          "price": 17900000,
           "agentPrice1": 18200000,
           "agentPrice2": 18200000
-        },
-        {
-          "variantId": 1497,
-          "sku": "PRO-BLACK&libernovo-stepsync-footrest-black",
-          "barcode": "Libernovo PRO Đen Kèm Gác Chân",
-          "displayName": null,
-          "price": 21300000,
-          "agentPrice1": 19200000,
-          "agentPrice2": 19200000
-        },
-        {
-          "variantId": 1498,
-          "sku": "PRO-GREY",
-          "barcode": "Libernovo PRO Xám",
-          "displayName": null,
-          "price": 19900000,
-          "agentPrice1": 18200000,
-          "agentPrice2": 18200000
-        },
-        {
-          "variantId": 1499,
-          "sku": "PRO-GREY&libernovo-stepsync-footrest-white",
-          "barcode": "Libernovo PRO Xám Kèm Gác Chân",
-          "displayName": null,
-          "price": 21300000,
-          "agentPrice1": 19200000,
-          "agentPrice2": 19200000
         }
       ]
     },
@@ -2584,7 +2584,7 @@
           "sku": "libernovo-stepsync-footrest-white",
           "barcode": "Gác Chân Libernovo Xám",
           "displayName": "Space Grey",
-          "price": 1500000,
+          "price": 1250000,
           "agentPrice1": 1000000,
           "agentPrice2": 1000000
         },
@@ -2593,7 +2593,7 @@
           "sku": "libernovo-stepsync-footrest-black",
           "barcode": "Gác Chân Libernovo Đen",
           "displayName": "Midnigh Black",
-          "price": 1500000,
+          "price": 1250000,
           "agentPrice1": 1000000,
           "agentPrice2": 1000000
         },
@@ -2602,7 +2602,7 @@
           "sku": "libernovo-stepsync-footrest-green",
           "barcode": "Gác Chân Libernovo Xanh",
           "displayName": null,
-          "price": 1500000,
+          "price": 1250000,
           "agentPrice1": 1000000,
           "agentPrice2": 1000000
         }
@@ -2637,22 +2637,22 @@
       "productName": "Khung Bàn Nâng Hạ 2 Động Cơ Omni",
       "variants": [
         {
-          "variantId": 1508,
+          "variantId": 2527,
           "sku": "NH-2DC-OMNI-DEN",
           "barcode": "Khung bàn 2 động cơ Omni Desk - Đen",
           "displayName": "Đen",
           "price": 7500000,
-          "agentPrice1": 6000000,
-          "agentPrice2": 6000000
+          "agentPrice1": null,
+          "agentPrice2": null
         },
         {
-          "variantId": 1509,
+          "variantId": 2528,
           "sku": "NH-2DC-OMNI-TRANG",
           "barcode": "Khung bàn 2 động cơ Omni Desk - Trắng",
           "displayName": "Trắng",
           "price": 7500000,
-          "agentPrice1": 6000000,
-          "agentPrice2": 6000000
+          "agentPrice1": null,
+          "agentPrice2": null
         }
       ]
     },
@@ -2661,216 +2661,216 @@
       "productName": "Combo Bàn Nâng Hạ 2 Động Cơ Omni Desk",
       "variants": [
         {
-          "variantId": 1809,
+          "variantId": 2495,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1407-MB-TRANG",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m trắng",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m trắng",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1810,
+          "variantId": 2496,
           "sku": "NH-2DC-OMNI-TRANG&25MM-16075-MB-TRANG",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m trắng",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m trắng",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1811,
+          "variantId": 2497,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1808-MB-TRANG",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m trắng",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m trắng",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1812,
+          "variantId": 2498,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1407-MB-DEN",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m đen",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m đen",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1813,
+          "variantId": 2499,
           "sku": "NH-2DC-OMNI-TRANG&25MM-16075-MB-DEN",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m đen",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m đen",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1814,
+          "variantId": 2500,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1808-MB-DEN",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m đen",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m đen",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1815,
+          "variantId": 2501,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1407-MB-VANGO",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m vân gỗ",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m vân gỗ",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1816,
+          "variantId": 2502,
           "sku": "NH-2DC-OMNI-TRANG&25MM-16075-MB-VANGO",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m vân gỗ",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m vân gỗ",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1817,
+          "variantId": 2503,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1808-MB-VANGO",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m vân gỗ",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m vân gỗ",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1818,
+          "variantId": 2504,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1407-MB-SOI-OAK",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m sồi oak",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.4m x 0.7m sồi oak",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1819,
+          "variantId": 2505,
           "sku": "NH-2DC-OMNI-TRANG&25MM-16075-MB-SOI-OAK",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m sồi oak",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.6m x 0.75m sồi oak",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1820,
+          "variantId": 2506,
           "sku": "NH-2DC-OMNI-TRANG&25MM-1808-MB-SOI-OAK",
-          "barcode": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m sồi oak",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni trắng / mặt bàn 1.8m x 0.8m sồi oak",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1821,
+          "variantId": 2507,
           "sku": "NH-2DC-OMNI-DEN&25MM-1407-MB-TRANG",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m trắng",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m trắng",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1822,
+          "variantId": 2508,
           "sku": "NH-2DC-OMNI-DEN&25MM-16075-MB-TRANG",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m trắng",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m trắng",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1823,
+          "variantId": 2509,
           "sku": "NH-2DC-OMNI-DEN&25MM-1808-MB-TRANG",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m trắng",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m trắng",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1824,
+          "variantId": 2510,
           "sku": "NH-2DC-OMNI-DEN&25MM-1407-MB-DEN",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m đen",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m đen",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1825,
+          "variantId": 2511,
           "sku": "NH-2DC-OMNI-DEN&25MM-16075-MB-DEN",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m đen",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m đen",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1826,
+          "variantId": 2512,
           "sku": "NH-2DC-OMNI-DEN&25MM-1808-MB-DEN",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m đen",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m đen",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1827,
+          "variantId": 2513,
           "sku": "NH-2DC-OMNI-DEN&25MM-1407-MB-VANGO",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m vân gỗ",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m vân gỗ",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1828,
+          "variantId": 2514,
           "sku": "NH-2DC-OMNI-DEN&25MM-16075-MB-VANGO",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m vân gỗ",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m vân gỗ",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1829,
+          "variantId": 2515,
           "sku": "NH-2DC-OMNI-DEN&25MM-1808-MB-VANGO",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m vân gỗ",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m vân gỗ",
           "price": 9150000,
           "agentPrice1": 7500000,
           "agentPrice2": 7500000
         },
         {
-          "variantId": 1830,
+          "variantId": 2516,
           "sku": "NH-2DC-OMNI-DEN&25MM-1407-MB-SOI-OAK",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m sồi oak",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.4m x 0.7m sồi oak",
           "price": 8800000,
           "agentPrice1": 7250000,
           "agentPrice2": 7250000
         },
         {
-          "variantId": 1831,
+          "variantId": 2517,
           "sku": "NH-2DC-OMNI-DEN&25MM-16075-MB-SOI-OAK",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m sồi oak",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.6m x 0.75m sồi oak",
           "price": 8900000,
           "agentPrice1": 7350000,
           "agentPrice2": 7350000
         },
         {
-          "variantId": 1832,
+          "variantId": 2518,
           "sku": "NH-2DC-OMNI-DEN&25MM-1808-MB-SOI-OAK",
-          "barcode": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m sồi oak",
+          "barcode": null,
           "displayName": "khung 2 động cơ omni đen / mặt bàn 1.8m x 0.8m sồi oak",
           "price": 9150000,
           "agentPrice1": 7500000,
