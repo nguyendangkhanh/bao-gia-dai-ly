@@ -1504,6 +1504,2821 @@
           }
         }
       ]
+    },
+    {
+      "dealerShortName": "Alex VGS",
+      "snapshotVersion": "2026-11-27T08:30:34.917Z",
+      "priceTier": "agent1",
+      "acknowledgedAt": "2026-11-27T08:30:37.940Z",
+      "changedVariantIds": [
+        23,
+        25,
+        957,
+        24,
+        1366,
+        814,
+        813,
+        815,
+        810,
+        809,
+        811,
+        816,
+        808,
+        812,
+        1367,
+        1365,
+        139,
+        140,
+        1730,
+        1723,
+        1733,
+        1724,
+        1732,
+        1731,
+        1725,
+        1722,
+        1487,
+        1471,
+        1472,
+        138,
+        137,
+        136,
+        135,
+        134,
+        133,
+        131,
+        132,
+        30,
+        29,
+        31,
+        28,
+        939,
+        940,
+        1611,
+        1619,
+        1620,
+        1623,
+        1624,
+        1626,
+        1631,
+        1632,
+        1633,
+        1608,
+        1605,
+        1601,
+        1600,
+        1599,
+        1630,
+        1629,
+        1625,
+        1622,
+        1617,
+        1616,
+        1615,
+        1614,
+        1613,
+        1609,
+        1606,
+        1604,
+        1602,
+        1598,
+        1628,
+        1627,
+        1621,
+        1618,
+        1612,
+        1610,
+        1607,
+        1603,
+        1490,
+        1489,
+        92,
+        93,
+        13,
+        12,
+        11,
+        10,
+        909,
+        907,
+        905,
+        947,
+        912,
+        914,
+        948,
+        906,
+        908,
+        950,
+        949,
+        913,
+        1372,
+        1371,
+        952,
+        951,
+        903,
+        1370,
+        1369,
+        1368,
+        1373,
+        911,
+        910,
+        904,
+        926,
+        923,
+        925,
+        924,
+        37,
+        38,
+        39,
+        36,
+        130,
+        129,
+        90,
+        91,
+        89,
+        85,
+        86,
+        88,
+        87,
+        84,
+        83,
+        1457,
+        1459,
+        1456,
+        1458,
+        790,
+        798,
+        797,
+        791,
+        792,
+        794,
+        793,
+        795,
+        796,
+        789,
+        79,
+        80,
+        81,
+        82,
+        1352,
+        1349,
+        1350,
+        1351,
+        112,
+        111,
+        116,
+        110,
+        109,
+        118,
+        119,
+        115,
+        117,
+        114,
+        113,
+        1336,
+        1335,
+        77,
+        74,
+        75,
+        76,
+        63,
+        65,
+        64,
+        105,
+        101,
+        100,
+        99,
+        106,
+        102,
+        107,
+        103,
+        108,
+        104,
+        2527,
+        2528,
+        72,
+        73,
+        71,
+        70,
+        40,
+        41,
+        2518,
+        2516,
+        2515,
+        2502,
+        2501,
+        2500,
+        2499,
+        2507,
+        2508,
+        2509,
+        2510,
+        2511,
+        2512,
+        2513,
+        2514,
+        2517,
+        2495,
+        2498,
+        2503,
+        2504,
+        2496,
+        2497,
+        2505,
+        2506,
+        62,
+        61,
+        52,
+        51,
+        68,
+        69,
+        976,
+        977,
+        975,
+        974,
+        60,
+        59,
+        8,
+        7,
+        6,
+        9,
+        1574,
+        1573,
+        1572,
+        98,
+        95,
+        97,
+        96,
+        94,
+        1483,
+        1484,
+        1485,
+        1482,
+        1467,
+        1468,
+        1497,
+        1492,
+        1498,
+        1493,
+        1499,
+        1496,
+        5,
+        3,
+        4,
+        42,
+        43
+      ],
+      "changes": [
+        {
+          "variantId": 23,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 180000,
+            "newValue": 255000,
+            "amount": 75000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 25,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 255000,
+            "newValue": 395000,
+            "amount": 140000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 957,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 200000,
+            "newValue": 390000,
+            "amount": 190000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 24,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 255000,
+            "newValue": 395000,
+            "amount": 140000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1366,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 475000,
+            "newValue": 650000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 814,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 525000,
+            "newValue": 700000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 813,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 475000,
+            "newValue": 650000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 815,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 525000,
+            "newValue": 700000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 810,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 375000,
+            "newValue": 500000,
+            "amount": 125000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 809,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 375000,
+            "newValue": 500000,
+            "amount": 125000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 811,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 475000,
+            "newValue": 650000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 816,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 525000,
+            "newValue": 700000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 808,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 375000,
+            "newValue": 500000,
+            "amount": 125000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 812,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 475000,
+            "newValue": 650000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1367,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 525000,
+            "newValue": 700000,
+            "amount": 175000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1365,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 375000,
+            "newValue": 500000,
+            "amount": 125000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 139,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 780000,
+            "newValue": 930000,
+            "amount": 150000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 140,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 830000,
+            "newValue": 980000,
+            "amount": 150000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1730,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1723,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1733,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1724,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1732,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1731,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1725,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1722,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 850000,
+            "newValue": 1250000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1487,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1000000,
+            "newValue": 1250000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1471,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1000000,
+            "newValue": 1250000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1472,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1000000,
+            "newValue": 1250000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 138,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1160000,
+            "newValue": 1480000,
+            "amount": 320000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 137,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1160000,
+            "newValue": 1480000,
+            "amount": 320000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 136,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1160000,
+            "newValue": 1480000,
+            "amount": 320000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 135,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1380000,
+            "newValue": 1680000,
+            "amount": 300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 134,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1380000,
+            "newValue": 1680000,
+            "amount": 300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 133,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1380000,
+            "newValue": 1680000,
+            "amount": 300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 131,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1380000,
+            "newValue": 1680000,
+            "amount": 300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 132,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1380000,
+            "newValue": 1680000,
+            "amount": 300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 30,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1525000,
+            "newValue": 2050000,
+            "amount": 525000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 29,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1475000,
+            "newValue": 2000000,
+            "amount": 525000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 31,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1525000,
+            "newValue": 2050000,
+            "amount": 525000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 28,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1475000,
+            "newValue": 2000000,
+            "amount": 525000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 939,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2200000,
+            "amount": 2200000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 940,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2200000,
+            "amount": 2200000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1611,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1500000,
+            "newValue": 1950000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1619,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 1950000,
+            "amount": 1950000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1620,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 1950000,
+            "amount": 1950000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1623,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2050000,
+            "amount": 2050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1624,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2050000,
+            "amount": 2050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1626,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2050000,
+            "amount": 2050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1631,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2300000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1632,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2300000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1633,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2300000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1608,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1350000,
+            "newValue": 1700000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1605,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1350000,
+            "newValue": 1700000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1601,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1250000,
+            "newValue": 1600000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1600,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1250000,
+            "newValue": 1600000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1599,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1250000,
+            "newValue": 1600000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1630,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2300000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1629,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2300000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1625,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2050000,
+            "amount": 2050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1622,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2050000,
+            "amount": 2050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1617,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 1950000,
+            "amount": 1950000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1616,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 1950000,
+            "amount": 1950000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1615,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1500000,
+            "newValue": 1950000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1614,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1500000,
+            "newValue": 1950000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1613,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1500000,
+            "newValue": 1950000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1609,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1350000,
+            "newValue": 1700000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1606,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1350000,
+            "newValue": 1700000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1604,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1350000,
+            "newValue": 1700000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1602,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1250000,
+            "newValue": 1600000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1598,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1250000,
+            "newValue": 1600000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1628,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2300000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1627,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 2050000,
+            "amount": 2050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1621,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 1950000,
+            "amount": 1950000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1618,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 1950000,
+            "amount": 1950000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1612,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1500000,
+            "newValue": 1950000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1610,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1500000,
+            "newValue": 1950000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1607,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1350000,
+            "newValue": 1700000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1603,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1250000,
+            "newValue": 1600000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1490,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1750000,
+            "newValue": 2350000,
+            "amount": 600000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1489,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1750000,
+            "newValue": 2350000,
+            "amount": 600000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 92,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1950000,
+            "newValue": 2350000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 93,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1950000,
+            "newValue": 2350000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 13,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2550000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 12,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2550000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 11,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2550000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 10,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2550000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 909,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 907,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 905,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 947,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 912,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 914,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 948,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 906,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 908,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 950,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 949,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 913,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1372,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1371,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 952,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 951,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 903,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1370,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1369,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1368,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1373,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2050000,
+            "newValue": 2750000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 911,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2000000,
+            "newValue": 2700000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 910,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 904,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 1850000,
+            "newValue": 2550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 926,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2300000,
+            "newValue": 2800000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 923,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2300000,
+            "newValue": 2800000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 925,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2300000,
+            "newValue": 2800000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 924,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2300000,
+            "newValue": 2800000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 37,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2100000,
+            "newValue": 3000000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 38,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2100000,
+            "newValue": 3000000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 39,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2100000,
+            "newValue": 3000000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 36,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2100000,
+            "newValue": 3000000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 130,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2800000,
+            "newValue": 3250000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 129,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2800000,
+            "newValue": 3250000,
+            "amount": 450000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 90,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2500000,
+            "newValue": 2750000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 91,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3070000,
+            "newValue": 3400000,
+            "amount": 330000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 89,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2500000,
+            "newValue": 2750000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 85,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3330000,
+            "newValue": 3850000,
+            "amount": 520000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 86,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3070000,
+            "newValue": 3550000,
+            "amount": 480000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 88,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3230000,
+            "newValue": 3700000,
+            "amount": 470000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 87,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3490000,
+            "newValue": 4000000,
+            "amount": 510000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 84,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3070000,
+            "newValue": 3550000,
+            "amount": 480000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 83,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3330000,
+            "newValue": 3850000,
+            "amount": 520000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1457,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3000000,
+            "newValue": 4000000,
+            "amount": 1000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1459,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3200000,
+            "newValue": 4300000,
+            "amount": 1100000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1456,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3000000,
+            "newValue": 4000000,
+            "amount": 1000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1458,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3200000,
+            "newValue": 4300000,
+            "amount": 1100000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 790,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4100000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 798,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4000000,
+            "newValue": 4900000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 797,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4000000,
+            "newValue": 4900000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 791,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4400000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 792,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4400000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 794,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4000000,
+            "newValue": 4900000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 793,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4000000,
+            "newValue": 4900000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 795,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4400000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 796,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4400000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 789,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4100000,
+            "amount": 400000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 79,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4200000,
+            "newValue": 4300000,
+            "amount": 100000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 80,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4450000,
+            "newValue": 4600000,
+            "amount": 150000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 81,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4550000,
+            "newValue": 4600000,
+            "amount": 50000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 82,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4800000,
+            "newValue": 4900000,
+            "amount": 100000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1352,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4200000,
+            "newValue": 5050000,
+            "amount": 850000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1349,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3700000,
+            "newValue": 4400000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1350,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3850000,
+            "newValue": 4550000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1351,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4050000,
+            "newValue": 4900000,
+            "amount": 850000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 112,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3900000,
+            "newValue": 4600000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 111,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3900000,
+            "newValue": 4600000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 116,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4250000,
+            "newValue": 4950000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 110,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3900000,
+            "newValue": 4600000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 109,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3900000,
+            "newValue": 4600000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 118,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4200000,
+            "newValue": 5100000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 119,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4550000,
+            "newValue": 5450000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 115,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3900000,
+            "newValue": 4600000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 117,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4200000,
+            "newValue": 5100000,
+            "amount": 900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 114,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 3900000,
+            "newValue": 4600000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 113,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4250000,
+            "newValue": 4950000,
+            "amount": 700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1336,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2900000,
+            "newValue": 5490000,
+            "amount": 2590000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1335,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 2900000,
+            "newValue": 5490000,
+            "amount": 2590000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 77,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5650000,
+            "newValue": 5700000,
+            "amount": 50000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 74,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6050000,
+            "newValue": 6300000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 75,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5650000,
+            "newValue": 5700000,
+            "amount": 50000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 76,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6050000,
+            "newValue": 6300000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 63,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 5200000,
+            "amount": 5200000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 65,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 6500000,
+            "amount": 6500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 64,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 5200000,
+            "amount": 5200000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 105,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5300000,
+            "newValue": 6590000,
+            "amount": 1290000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 101,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4700000,
+            "newValue": 5590000,
+            "amount": 890000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 100,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4700000,
+            "newValue": 5390000,
+            "amount": 690000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 99,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 4400000,
+            "newValue": 5090000,
+            "amount": 690000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 106,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5600000,
+            "newValue": 6890000,
+            "amount": 1290000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 102,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5000000,
+            "newValue": 5890000,
+            "amount": 890000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 107,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 350000,
+            "newValue": 600000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 103,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5000000,
+            "newValue": 6090000,
+            "amount": 1090000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 108,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 350000,
+            "newValue": 600000,
+            "amount": 250000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 104,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5300000,
+            "newValue": 6390000,
+            "amount": 1090000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2527,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2528,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 7500000,
+            "amount": 7500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 72,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6875000,
+            "newValue": 7600000,
+            "amount": 725000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 73,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6460000,
+            "newValue": 7200000,
+            "amount": 740000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 71,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6050001,
+            "newValue": 6800000,
+            "amount": 749999,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 70,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6460000,
+            "newValue": 7200000,
+            "amount": 740000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 40,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5800000,
+            "newValue": 8000000,
+            "amount": 2200000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 41,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 5800000,
+            "newValue": 8000000,
+            "amount": 2200000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2518,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2516,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2515,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2502,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2501,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2500,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2499,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2507,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2508,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2509,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2510,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2511,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2512,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2513,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2514,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2517,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2495,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2498,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2503,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2504,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 8800000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2496,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2497,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2505,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7350000,
+            "newValue": 8900000,
+            "amount": 1550000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 2506,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7500000,
+            "newValue": 9150000,
+            "amount": 1650000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 62,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 8700000,
+            "newValue": 9200000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 61,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 8000000,
+            "newValue": 8500000,
+            "amount": 500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 52,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 8600000,
+            "newValue": 10100000,
+            "amount": 1500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 51,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 8600000,
+            "newValue": 10100000,
+            "amount": 1500000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 68,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 10200000,
+            "newValue": 11250000,
+            "amount": 1050000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 69,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 10420000,
+            "newValue": 11400000,
+            "amount": 980000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 976,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 9000000,
+            "newValue": 11000000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 977,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 9500000,
+            "newValue": 11500000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 975,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 10000000,
+            "newValue": 12000000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 974,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 9000000,
+            "newValue": 11000000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 60,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 12900000,
+            "amount": 12900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 59,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 12900000,
+            "amount": 12900000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 8,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 12100000,
+            "newValue": 14100000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 7,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 11100000,
+            "newValue": 13100000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 6,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 12100000,
+            "newValue": 14100000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 9,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 11100000,
+            "newValue": 13100000,
+            "amount": 2000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1574,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 15000000,
+            "newValue": 18000000,
+            "amount": 3000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1573,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 11200000,
+            "newValue": 13500000,
+            "amount": 2300000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1572,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 11200000,
+            "newValue": 12900000,
+            "amount": 1700000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 98,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 15000000,
+            "newValue": 18000000,
+            "amount": 3000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 95,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7100000,
+            "newValue": 7790000,
+            "amount": 690000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 97,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7650000,
+            "newValue": 8340000,
+            "amount": 690000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 96,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 7250000,
+            "newValue": 7940000,
+            "amount": 690000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 94,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 6700000,
+            "newValue": 7390000,
+            "amount": 690000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1483,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 16500000,
+            "newValue": 16450000,
+            "amount": 50000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1484,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 16500000,
+            "newValue": 16450000,
+            "amount": 50000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1485,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 16500000,
+            "newValue": 16450000,
+            "amount": 50000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1482,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 15500000,
+            "newValue": 15200000,
+            "amount": 300000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1467,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 15500000,
+            "newValue": 15200000,
+            "amount": 300000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1468,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 15500000,
+            "newValue": 15200000,
+            "amount": 300000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1497,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 19200000,
+            "newValue": 19150000,
+            "amount": 50000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1492,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 11500000,
+            "newValue": 11600000,
+            "amount": 100000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1498,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 18200000,
+            "newValue": 17900000,
+            "amount": 300000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1493,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 12500000,
+            "newValue": 12850000,
+            "amount": 350000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 1499,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 19200000,
+            "newValue": 19150000,
+            "amount": 50000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 1496,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 18200000,
+            "newValue": 17900000,
+            "amount": 300000,
+            "direction": "decreased"
+          }
+        },
+        {
+          "variantId": 5,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 30000000,
+            "amount": 30000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 3,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 30000000,
+            "amount": 30000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 4,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 0,
+            "newValue": 30000000,
+            "amount": 30000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 42,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 52000000,
+            "newValue": 57000000,
+            "amount": 5000000,
+            "direction": "increased"
+          }
+        },
+        {
+          "variantId": 43,
+          "retailChange": null,
+          "dealerChange": {
+            "oldValue": 52000000,
+            "newValue": 57000000,
+            "amount": 5000000,
+            "direction": "increased"
+          }
+        }
+      ]
     }
   ]
 }
