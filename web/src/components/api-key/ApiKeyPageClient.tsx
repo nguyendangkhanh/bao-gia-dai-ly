@@ -8,13 +8,11 @@ import ApiDocs from "./ApiDocs";
 export default function ApiKeyPageClient({
   initialStatus,
   baseUrl,
-  initialApiKey,
 }: {
   initialStatus: DealerApiKeyStatus;
   baseUrl: string;
-  initialApiKey?: string | null;
 }) {
-  const [apiKey, setApiKey] = useState<string | null>(initialApiKey || null);
+  const [apiKey, setApiKey] = useState<string | null>(null);
 
   return (
     <>

@@ -2,16 +2,15 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import Link from "next/link";
 import { getSession } from "@/lib/auth";
-import { getApiKeyStatusForDealer, getApiKeyRawForDealer } from "@/lib/dealer-api-keys";
+import { getApiKeyStatusForDealer } from "@/lib/dealer-api-keys";
 import ApiKeyPageClient from "@/components/api-key/ApiKeyPageClient";
 
 export default async function ApiKeyPage() {
   const session = await getSession();
   if (!session) redirect("/login");
 
-  const [status, rawKey, h] = await Promise.all([
-    getApiKeyStatusForDealer(session.shortName),
-    getApiKeyRawForDealer(session.shortName),
+  const [status, h] = await Promise.all([
+    getApiKeyStatusForDealer(session.dealerId),
     headers(),
   ]);
   const host = h.get("host") || "localhost:3009";
@@ -35,7 +34,7 @@ export default async function ApiKeyPage() {
         </div>
       </section>
 
-      <ApiKeyPageClient initialStatus={status} baseUrl={baseUrl} initialApiKey={rawKey} />
+      <ApiKeyPageClient initialStatus={status} baseUrl={baseUrl} />
     </main>
   );
 }
