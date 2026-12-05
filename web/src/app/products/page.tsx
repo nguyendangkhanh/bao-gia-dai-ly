@@ -4,9 +4,8 @@ import { clearSession, getSession } from "@/lib/auth";
 import ProductsCatalog from "@/components/products/ProductsCatalog";
 import HotQuickTags from "@/components/products/HotQuickTags";
 import DealerPolicyTabs from "@/components/products/DealerPolicyTabs";
-import PriceChangeNotificationPopup from "@/components/products/PriceChangeNotificationPopup";
 import CartIcon from "@/components/cart/CartIcon";
-import { getPendingPriceNotificationForDealer, getRecentlyAcknowledgedChanges } from "@/lib/price-notifications";
+import { getRecentlyAcknowledgedChanges } from "@/lib/price-notifications";
 import { Product, ProductVariant } from "@/types/product";
 import { getProductFilterRules, filterIgnoredProductsSync } from "@/lib/product-filters";
 import { resolveImageUrl } from "@/lib/image-url";
@@ -160,14 +159,7 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
     filteredSorted = filterAndSortProducts(enrichedProducts, tierKey, skuOrderMap, filterRules);
   }
 
-  const [pendingPriceNotification, recentlyChangedPriceDeltas] = await Promise.all([
-    getPendingPriceNotificationForDealer({
-      dealerShortName: session.shortName,
-      priceTier: session.priceTier,
-      products: enrichedProducts,
-    }),
-    getRecentlyAcknowledgedChanges(session.shortName),
-  ]);
+  const recentlyChangedPriceDeltas = await getRecentlyAcknowledgedChanges(session.shortName);
 
   return (
     <>
@@ -204,8 +196,6 @@ export default async function ProductsPage({ searchParams }: { searchParams: Pro
 
         <HotQuickTags tags={quickTags} />
       </main>
-
-      <PriceChangeNotificationPopup notification={pendingPriceNotification} />
     </>
   );
 }
