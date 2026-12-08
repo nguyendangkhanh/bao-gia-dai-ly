@@ -17,6 +17,11 @@ const nextConfig: NextConfig = {
         hostname: "**.themanson.vn",
         pathname: "/**",
       },
+      {
+        protocol: "https",
+        hostname: "themanson.b-cdn.net",
+        pathname: "/**",
+      },
     ],
   },
 };
