@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   images: {
     formats: ["image/avif", "image/webp"],
     minimumCacheTTL: 2678400,
+    // crm.themanson.vn resolves to 127.0.0.1 on the production host (same server).
+    // Allow the image optimizer to fetch from it; URLs are still limited by remotePatterns.
+    dangerouslyAllowLocalIP: true,
     remotePatterns: [
       {
         protocol: "https",
