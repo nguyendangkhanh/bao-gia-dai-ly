@@ -11,12 +11,7 @@ const nextConfig: NextConfig = {
     remotePatterns: [
       {
         protocol: "https",
-        hostname: "crm.themanson.vn",
-        pathname: "/**",
-      },
-      {
-        protocol: "https",
-        hostname: "cdn.themanson.vn",
+        hostname: "**.themanson.vn",
         pathname: "/**",
       },
     ],
