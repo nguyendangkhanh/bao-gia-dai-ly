@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Image from "next/image";
 import { useCart } from "@/components/cart/CartProvider";
 import { resolveImageUrl } from "@/lib/image-url";
 import type { PriceAcknowledgementVariantChange } from "@/lib/price-notifications";
@@ -159,12 +160,14 @@ export default function ProductsSectionList({
               className="rounded-xl border border-zinc-200 bg-white overflow-hidden transition-shadow hover:shadow-lg cursor-pointer"
               onClick={() => openPopup(p)}
             >
-              <div className="aspect-square bg-zinc-50 overflow-hidden">
+              <div className="relative aspect-square bg-zinc-50 overflow-hidden">
                 {p.cover ? (
-                  <img
+                  <Image
                     src={resolveImageUrl(p.cover)}
                     alt={p.name}
-                    className="h-full w-full object-cover"
+                    fill
+                    sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 15vw"
+                    className="object-cover"
                     loading="lazy"
                   />
                 ) : (
@@ -213,12 +216,15 @@ export default function ProductsSectionList({
             <div className="lg:grid lg:grid-cols-2 lg:gap-0">
               {/* Image gallery */}
               <div className="relative bg-zinc-50 lg:rounded-l-2xl overflow-hidden">
-                <div className="aspect-square">
+                <div className="relative aspect-square">
                   {currentImg ? (
-                    <img
+                    <Image
                       src={resolveImageUrl(currentImg.url)}
                       alt={popupProduct.name}
-                      className="h-full w-full object-contain"
+                      fill
+                      sizes="(max-width: 1024px) 100vw, 50vw"
+                      className="object-contain"
+                      priority
                     />
                   ) : (
                     <div className="h-full w-full flex items-center justify-center text-zinc-300 text-lg">
@@ -256,7 +262,7 @@ export default function ProductsSectionList({
                           i === galleryIdx ? "border-orange-500" : "border-zinc-200"
                         }`}
                       >
-                        <img src={resolveImageUrl(img.url)} alt="" className="h-full w-full object-cover" />
+                        <Image src={resolveImageUrl(img.url)} alt="" width={48} height={48} className="h-full w-full object-cover" />
                       </button>
                     ))}
                   </div>
@@ -319,9 +325,11 @@ export default function ProductsSectionList({
                         >
                           {/* Variant image */}
                           {img ? (
-                            <img
+                            <Image
                               src={resolveImageUrl(img)}
                               alt=""
+                              width={48}
+                              height={48}
                               className={`h-12 w-12 rounded-lg object-cover flex-shrink-0 border-2 ${
                                 isSelected ? "border-orange-500" : "border-zinc-200"
                               }`}
