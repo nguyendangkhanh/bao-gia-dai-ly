@@ -293,11 +293,11 @@ export default function ProductsSectionList({
                           -{selDiscount}%
                         </span>
                       )}
-                      {vat && (
-                        <span className="rounded-md bg-emerald-500 text-white text-xs font-bold px-1.5 py-0.5">
-                          +8% VAT
-                        </span>
-                      )}
+                      <span
+                        className={`rounded-md bg-emerald-500 text-white text-xs font-bold px-1.5 py-0.5 ${vat ? "" : "invisible"}`}
+                      >
+                        +8% VAT
+                      </span>
                     </div>
                     <p className="text-xs text-zinc-500 mt-1">
                       Giá {priceTier === "agent2" ? "Đại lý 2" : "Đại lý 1"} · {selectedVariant.barcode || selectedVariant.displayName || ""}
