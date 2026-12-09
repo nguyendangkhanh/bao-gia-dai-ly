@@ -2,6 +2,7 @@
 
 import { useEffect, useState, useCallback, useMemo, Fragment } from "react";
 import Link from "next/link";
+import { resolveImageUrl } from "@/lib/image-url";
 
 type OrderStatus = "pending" | "calculated" | "paid" | "confirmed" | "deducted";
 
@@ -265,7 +266,7 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
                     {lineItems.length > 0 && (
                       <div className="mt-2 space-y-1">
                         {lineItems.slice(0, 2).map((li) => {
-                          const img = li.imageUrl || li.productVariant?.image?.sizes?.thumbnail?.url || li.productVariant?.image?.sizes?.small?.url || li.productVariant?.image?.url;
+                          const img = resolveImageUrl(li.imageUrl || li.productVariant?.image?.sizes?.thumbnail?.url || li.productVariant?.image?.sizes?.small?.url || li.productVariant?.image?.url);
                           const name = li.name || li.productVariant?.barcode || li.productVariant?.displayName || li.productVariant?.sku || `#${li.id}`;
                           return (
                             <div key={li.id} className="flex items-center gap-2">
@@ -359,7 +360,7 @@ export default function OrdersListClient({ dealerName }: { dealerName: string })
                             {lineItems.length > 0 && (
                               <div className="mt-1.5 space-y-1.5">
                                 {lineItems.map((li) => {
-                                  const img = li.imageUrl || li.productVariant?.image?.sizes?.thumbnail?.url || li.productVariant?.image?.sizes?.small?.url || li.productVariant?.image?.url;
+                                  const img = resolveImageUrl(li.imageUrl || li.productVariant?.image?.sizes?.thumbnail?.url || li.productVariant?.image?.sizes?.small?.url || li.productVariant?.image?.url);
                                   const name = li.name || li.productVariant?.barcode || li.productVariant?.displayName || li.productVariant?.sku || `#${li.id}`;
                                   return (
                                     <div key={li.id} className="flex items-center gap-2">

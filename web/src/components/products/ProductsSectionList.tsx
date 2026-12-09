@@ -73,11 +73,15 @@ export default function ProductsSectionList({
   const [selectedIdx, setSelectedIdx] = useState(0);
   const [addedId, setAddedId] = useState<number | null>(null);
   const [galleryIdx, setGalleryIdx] = useState(0);
+  const [vat, setVat] = useState(false);
+
+  const withVat = (n: number) => (vat ? Math.round(n * 1.08) : n);
 
   const openPopup = (p: Product) => {
     setPopupProduct(p);
     setSelectedIdx(0);
     setGalleryIdx(0);
+    setVat(false);
   };
 
   const closePopup = () => setPopupProduct(null);
@@ -91,8 +95,8 @@ export default function ProductsSectionList({
       productName: p.name,
       variantName: v.barcode || v.displayName || "",
       sku: null,
-      retailPrice: v.price || 0,
-      dealerPrice: dp,
+      retailPrice: withVat(v.price || 0),
+      dealerPrice: withVat(dp),
       quantity: 1,
       imageUrl: img ? resolveImageUrl(img) : null,
     });
@@ -280,19 +284,33 @@ export default function ProductsSectionList({
                 {selectedVariant && (
                   <div className="rounded-xl bg-gradient-to-br from-orange-50 to-amber-50 border border-orange-200 px-4 py-3">
                     <div className="flex items-baseline gap-2 flex-wrap">
-                      <span className="text-2xl font-bold text-orange-600">{fmt(selDp)}</span>
+                      <span className="text-2xl font-bold text-orange-600">{fmt(withVat(selDp))}</span>
                       {selRetail > selDp && (
-                        <span className="text-sm text-zinc-400 line-through">{fmt(selRetail)}</span>
+                        <span className="text-sm text-zinc-400 line-through">{fmt(withVat(selRetail))}</span>
                       )}
                       {selDiscount > 0 && (
                         <span className="rounded-md bg-red-500 text-white text-xs font-bold px-1.5 py-0.5">
                           -{selDiscount}%
                         </span>
                       )}
+                      {vat && (
+                        <span className="rounded-md bg-emerald-500 text-white text-xs font-bold px-1.5 py-0.5">
+                          +8% VAT
+                        </span>
+                      )}
                     </div>
                     <p className="text-xs text-zinc-500 mt-1">
                       Giá {priceTier === "agent2" ? "Đại lý 2" : "Đại lý 1"} · {selectedVariant.barcode || selectedVariant.displayName || ""}
                     </p>
+                    <label className="mt-2 flex items-center gap-2 cursor-pointer select-none w-fit">
+                      <input
+                        type="checkbox"
+                        checked={vat}
+                        onChange={(e) => setVat(e.target.checked)}
+                        className="h-4 w-4 rounded border-zinc-300 text-orange-600 accent-orange-600 cursor-pointer"
+                      />
+                      <span className="text-xs font-medium text-zinc-700">VAT</span>
+                    </label>
                   </div>
                 )}
 
@@ -305,9 +323,11 @@ export default function ProductsSectionList({
                   </div>
                   <div className="divide-y divide-zinc-100 lg:max-h-[40vh] lg:overflow-y-auto">
                     {popupProduct.variants.map((v, idx) => {
-                      const dp = (priceTier === "agent1" ? v.agentPrice1 : v.agentPrice2) || 0;
-                      const rp = v.price || 0;
-                      const profit = rp - dp;
+                      const dpRaw = (priceTier === "agent1" ? v.agentPrice1 : v.agentPrice2) || 0;
+                      const rpRaw = v.price || 0;
+                      const dp = withVat(dpRaw);
+                      const rp = withVat(rpRaw);
+                      const profit = rpRaw - dpRaw;
                       const img = getVImg(popupProduct.images, v.imageId);
                       const isSelected = idx === selectedIdx;
                       const isAdded = addedId === v.id;
