@@ -314,6 +314,31 @@ export default function ProductsSectionList({
                   </div>
                 )}
 
+                {/* Specs: dimensions + weight */}
+                {selectedVariant && (() => {
+                  const weightKg = selectedVariant.weight ? selectedVariant.weight / 1000 : null;
+                  const dimensionsText = (selectedVariant.packageLength && selectedVariant.packageWidth && selectedVariant.packageHeight)
+                    ? `${selectedVariant.packageLength} × ${selectedVariant.packageWidth} × ${selectedVariant.packageHeight} cm`
+                    : null;
+                  if (!weightKg && !dimensionsText) return null;
+                  return (
+                    <div className="flex flex-wrap gap-x-4 gap-y-1.5 text-xs font-medium text-zinc-600">
+                      {dimensionsText && (
+                        <span className="inline-flex items-center gap-1.5">
+                          <span>📦</span>
+                          <span>D×R×C: {dimensionsText}</span>
+                        </span>
+                      )}
+                      {weightKg && (
+                        <span className="inline-flex items-center gap-1.5">
+                          <span>⚖️</span>
+                          <span>Cân nặng: {weightKg} kg</span>
+                        </span>
+                      )}
+                    </div>
+                  );
+                })()}
+
                 {/* Unified variant list */}
                 <div className="rounded-xl border border-zinc-200 overflow-hidden">
                   <div className="bg-zinc-50 px-4 py-2 border-b border-zinc-200">
